@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T18:39:29+00:00",
+ "checked_at": "2026-12-22T22:30:22+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -18,6 +18,48 @@
  "rejected_count": 132,
  "rejected": [
   {
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Male bowerbirds create color-coded ‘bachelor pads’ using human trash. They’re surprisingly beautiful.",
+   "url": "https://www.upworthy.com/male-bowerbirds-create-color-coded-bachelor-pads-using-human-trash-theyre-surprisingly-beautiful/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "In 1974, a nun put a groovy spin on ‘The Lord’s Prayer.’ It made the Billboard Hot 100.",
+   "url": "https://www.upworthy.com/in-1974-a-nun-put-a-groovy-spin-on-the-lords-prayer-it-made-the-billboard-hot-100/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Strangers rated their first conversation. Each missed something the other person felt.",
+   "url": "https://www.upworthy.com/strangers-rated-their-first-conversation-each-missed-something-the-other-person-felt/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "10-year-old Texas boy thinks he’s going to routine foster hearing. Then he gets a Christmas surprise.",
+   "url": "https://www.upworthy.com/10-year-old-texas-boy-thinks-hes-going-to-routine-foster-hearing-then-he-gets-a-christmas-surprise/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "In 1966, John Denver gave a song away for Christmas. It became Peter, Paul and Mary’s biggest hit.",
+   "url": "https://www.upworthy.com/in-1966-john-denver-gave-a-song-away-for-christmas-it-became-peter-paul-and-marys-biggest-hit/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "Costco cuts prices on toilet paper, coffee, steak, and more, passing most of its $489 million tariff refund back to members",
    "url": "https://www.upworthy.com/costco-cuts-prices-on-toilet-paper-coffee-steak-and-more-passing-most-of-its-489-million-tariff-refund-back-to-members/",
    "source": "Upworthy",
@@ -26,12 +68,6 @@
   {
    "title": "Dopamine expert explains the dangers of ‘work hard/play hard’ mentality and offers a different approach",
    "url": "https://www.upworthy.com/dopamine-expert-explains-the-dangers-of-work-hard-play-hard-mentality-and-offers-a-different-approach/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Does Margaret really sound like a great-grandma again? A century of baby names offers some clues.",
-   "url": "https://www.upworthy.com/does-margaret-really-sound-like-a-great-grandma-again-a-century-of-baby-names-offers-some-clues/",
    "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
@@ -96,36 +132,6 @@
    "reason": "horoscope, quiz or daily filler"
   },
   {
-   "title": "Goodwill shopper finds WWII Marine’s Purple Heart alongside a letter from his mother",
-   "url": "https://www.upworthy.com/pn-goodwill-purple-heart-wwii-marine-mothers-letter/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "The real teacher behind ‘Dead Poets Society’ had his own take on Mr. Keating",
-   "url": "https://www.upworthy.com/the-real-teacher-behind-dead-poets-society-had-his-own-take-on-mr-keating/",
-   "source": "Upworthy",
-   "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "Freddie Mercury got 72,000 people to sing ‘Ay-oh’ in unison at Live Aid in 1985. We may never see anything like it again.",
-   "url": "https://www.upworthy.com/freddie-mercury-got-72000-people-to-sing-ay-oh-in-unison-at-live-aid-in-1985-we-may-never-see-anything-like-it-again/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Dog trainers recommend the ‘3-second rule’ to see if your pup really enjoys being petted",
-   "url": "https://www.upworthy.com/dog-trainers-recommend-the-3-second-rule-to-see-if-your-pup-really-enjoys-being-petted/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "‘It’s not Hello & Goodbye.’ Native Hawaiian explains the real meaning of ’Aloha.’",
-   "url": "https://www.upworthy.com/its-not-hello-goodbye-native-hawaiian-explains-the-real-meaning-of-aloha/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Why Expect Holiday Traditions to Stay the Same, Even as Life Continually Changes?",
    "url": "https://nicenews.com/culture/why-expect-holiday-traditions-stay-same-even-as-life-continually-changes/",
    "source": "Nice News",
@@ -178,12 +184,6 @@
    "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
    "source": "Good News Network",
    "reason": "listicle or engagement bait"
-  },
-  {
-   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Why Do Fresh Winter Peas Taste Sweeter? The Science Behind Every Little Pod",
