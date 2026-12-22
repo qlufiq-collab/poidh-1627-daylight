@@ -21,6 +21,9 @@ approved. [`build.py`](build.py) reads the public RSS feeds listed in [`filters.
 new links load, commits the data and deploys the static site to GitHub Pages. The git history of `data/` is the refresh log, and
 [`data/last_run.json`](data/last_run.json) lists every rejected item of the last run with the reason.
 
+GitHub's scheduler can start a run late or skip it: none of the first slots after publishing fired. So a small backup timer outside
+GitHub dispatches the same workflow when the newest run is more than three and a half hours old.
+
 The filter is rule-based and readable. It removes horoscopes, quizzes, adverts, listicles, engagement bait, politics, and headlines about
 harm that do not report rescue, recovery or a reduction. General outlets need a good-news signal in the headline. It is **not a fact
 check**, and it misses things in both directions.
