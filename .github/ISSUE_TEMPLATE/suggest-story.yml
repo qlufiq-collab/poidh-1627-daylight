@@ -1,0 +1,16 @@
+name: Suggest a good story
+description: Propose a real, verifiable good-news story with a link to the original source.
+title: "Suggest: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the original story
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is good news
+      description: One or two sentences. A maintainer reviews it and adds the "approved" label; it appears in the next refresh.

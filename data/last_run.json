@@ -1,0 +1,843 @@
+{
+ "checked_at": "2026-12-22T14:21:36+00:00",
+ "sources": {
+  "Good News Network": "ok: 50 items",
+  "Good Good Good": "ok: 100 items",
+  "Reasons to be Cheerful": "ok: 10 items",
+  "The Optimist Daily": "ok: 10 items",
+  "Nice News": "ok: 10 items",
+  "Squirrel News": "ok: 10 items",
+  "Upworthy": "ok: 10 items",
+  "The Better India": "ok: 50 items",
+  "ScienceDaily": "ok: 60 items",
+  "NASA": "ok: 10 items",
+  "YES! Magazine": "ok: 50 items"
+ },
+ "candidates": 370,
+ "added": 98,
+ "rejected_count": 137,
+ "rejected": [
+  {
+   "title": "A New Shark Species Has Been Identified Off Kerala. What Do We Know About Its Survival?",
+   "url": "https://thebetterindia.com/wildlife/indian-bramble-shark-new-species-kerala-deep-sea-12936721",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
+   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Your Summer Gardening Routine May Not Work in Winter. 5 Things to Change",
+   "url": "https://thebetterindia.com/gardening/winter-gardening-mistakes-to-avoid-12896225",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink",
+   "url": "https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 22",
+   "url": "https://www.goodnewsnetwork.org/events061222/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Goodwill shopper finds WWII Marine’s Purple Heart alongside a letter from his mother",
+   "url": "https://www.upworthy.com/pn-goodwill-purple-heart-wwii-marine-mothers-letter/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "The real teacher behind ‘Dead Poets Society’ had his own take on Mr. Keating",
+   "url": "https://www.upworthy.com/the-real-teacher-behind-dead-poets-society-had-his-own-take-on-mr-keating/",
+   "source": "Upworthy",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "Freddie Mercury got 72,000 people to sing ‘Ay-oh’ in unison at Live Aid in 1985. We may never see anything like it again.",
+   "url": "https://www.upworthy.com/freddie-mercury-got-72000-people-to-sing-ay-oh-in-unison-at-live-aid-in-1985-we-may-never-see-anything-like-it-again/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Dog trainers recommend the ‘3-second rule’ to see if your pup really enjoys being petted",
+   "url": "https://www.upworthy.com/dog-trainers-recommend-the-3-second-rule-to-see-if-your-pup-really-enjoys-being-petted/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "‘It’s not Hello & Goodbye.’ Native Hawaiian explains the real meaning of ’Aloha.’",
+   "url": "https://www.upworthy.com/its-not-hello-goodbye-native-hawaiian-explains-the-real-meaning-of-aloha/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Why Expect Holiday Traditions to Stay the Same, Even as Life Continually Changes?",
+   "url": "https://nicenews.com/culture/why-expect-holiday-traditions-stay-same-even-as-life-continually-changes/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA Looks Ahead to Moon Base Mission Control",
+   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+   "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Communication expert shares 2-step method for talking to people who never admit they’re wrong",
+   "url": "https://www.upworthy.com/how-to-talk-to-people-that-cant-admit-theyre-wrong-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Middle-class families share how much they have in their savings accounts and it’s eye-opening",
+   "url": "https://www.upworthy.com/middle-class-family-savings-revealed-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Granddaughter teaches 102-year-old grandpa and 89-year-old grandma how to order Uber Eats",
+   "url": "https://www.upworthy.com/granddaughter-teaches-102-year-old-grandpa-and-89-year-old-grandma-how-to-order-on-uber-eats-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Man shares how not getting a wedding invite made him end a 10-year friendship, and it struck a chord",
+   "url": "https://www.upworthy.com/man-shares-how-not-getting-wedding-invite-made-him-end-a-10-year-friendship-and-it-struck-a-chord-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Happiness expert explains why ‘imposter syndrome’ is a good thing and how to lean into it",
+   "url": "https://www.upworthy.com/arthur-brooks-explains-how-to-lean-into-imposter-syndrome-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "49-YO Bihar Woman Turns Traditional Thekua & Gujiya Into a Rs 75 Crore Business",
+   "url": "https://thebetterindia.com/startup/veena-devi-traditional-snacks-thekua-bihar-business-12933105",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+   "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+   "source": "Good News Network",
+   "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Why Do Fresh Winter Peas Taste Sweeter? The Science Behind Every Little Pod",
+   "url": "https://thebetterindia.com/farming/why-green-peas-taste-sweeter-in-winter-12932519",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Before Refrigerators, Kashmir Had Hokh Syun. The Sun-Dried Vegetables That Prepared Families for Winter",
+   "url": "https://thebetterindia.com/culture/kashmir-hokh-syun-sun-dried-vegetables-winter-food-security-12932055",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "5 Fascinating Ways Himalayan Families Used Nature & Clever Home Design To Stay Warm in Winter",
+   "url": "https://thebetterindia.com/sustainability/traditional-himalayan-homes-winter-design-12922888",
+   "source": "The Better India",
+   "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 21",
+   "url": "https://www.goodnewsnetwork.org/events061221/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Host gifts, decoded: gifts to bring and gifts to ditch this season",
+   "url": "https://www.optimistdaily.com/2026/12/host-gifts-decoded-gifts-to-bring-and-gifts-to-ditch-this-season/",
+   "source": "The Optimist Daily",
+   "reason": "reading list, series teaser or gift guide"
+  },
+  {
+   "title": "Adventurer Will Kayak 300 Miles Across World’s Most Perilous Ocean Crossings to Fundraise for Dementia Research",
+   "url": "https://nicenews.com/sports/adventurer-louis-alexander-kayak-seven-crossings-dementia-research/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists discover a better way to make materials glow in the dark",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "These 3 common sleep habits may be quietly aging your brain",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+   "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+   "source": "Good News Network",
+   "reason": "promotion, podcast or newsletter"
+  },
+  {
+   "title": "From 2 Asian Para Games Golds to a Netflix Debut at 75: 11 Women Who Made India Proud in 2026",
+   "url": "https://thebetterindia.com/changemakers/inspiring-indian-women-2026-12922971",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+   "source": "ScienceDaily",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "'From My Oma to My Daughter': How One Goa Mum Keeps a 19th Century Christmas Tradition Alive",
+   "url": "https://thebetterindia.com/culture/advent-calendar-history-christmas-tradition-germany-goa-home-12916227",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 20",
+   "url": "https://www.goodnewsnetwork.org/events061220/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Scientists discover a hidden weakness in “forever chemicals”",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Two natural molecules could rival Ozempic with fewer side effects",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "From a Cancer Breakthrough to the Historic Moon Mission, Here Are 11 Good News Stories From 2026",
+   "url": "https://nicenews.com/culture/good-news-stories-from-2026/",
+   "source": "Nice News",
+   "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+   "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Why do some people develop an irregular heartbeat 40 years too early?",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005702.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A 450-Million-Year-Old Species, a Coastal Odisha Village & the Women Who Refuse To Let It Disappear",
+   "url": "https://thebetterindia.com/wildlife/dublagadi-women-save-horseshoe-crab-odisha-ghost-nets-12922604",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Rising seas are quietly swallowing thousands of acres of American farmland",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035457.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
+   "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "AI can predict your risk of death from just one photo of your face",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+   "source": "ScienceDaily",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A 72-year-old invention could unlock more powerful quantum computers",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Mars may still be capable of supporting life today, scientists say",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "This Plant With Bright Red Christmas Leaves Can Live for Years: How to Grow & Care for It at Home",
+   "url": "https://thebetterindia.com/gardening/poinsettia-care-christmas-plant-growing-guide-12922615",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 19",
+   "url": "https://www.goodnewsnetwork.org/events061219/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "India Is Building One of the World’s Biggest Museums: “It’s About People and Rituals”",
+   "url": "https://nicenews.com/culture/india-building-new-museum-yuge-yugeen-bharat/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+   "source": "ScienceDaily",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "These Christmas Decorations Are Made From Dal Lake's Weeds. Meet the Kashmiri Woman Behind Them",
+   "url": "https://thebetterindia.com/changemakers/kashmiri-woman-dal-lake-weeds-christmas-decor-grass-mache-12921511",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "30 Feel-Good Movies to Watch Over and Over Again",
+   "url": "https://nicenews.com/culture/feel-good-movies-to-watch-on-repeat/",
+   "source": "Nice News",
+   "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "Rafoogari: The Indian Art of Repairing Torn Sarees So Seamlessly, You Can Barely See the Stitch",
+   "url": "https://thebetterindia.com/culture/rafoogari-invisible-darning-india-saree-repair-artisans-12911958",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Podcast Transcript December 18th, 2026— Free birth care, safer social feeds and fewer oil imports: our last roundup of 2026",
+   "url": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-18th-2026-free-birth-care-safer-social-feeds-and-fewer-oil-imports-our-last-roundup-of-2026/",
+   "source": "The Optimist Daily",
+   "reason": "promotion, podcast or newsletter"
+  },
+  {
+   "title": "In Assam’s Karbi Hills, Ginger Has Its Own 2-Day Festival & Even Features in a Love Song",
+   "url": "https://thebetterindia.com/food/assam-karbi-anglong-ginger-hanso-festival-12920558",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "The Haldi You Add to Your Dal Every Day Has Other Uses Too: 5 Ways To Try It This Winter",
+   "url": "https://thebetterindia.com/web-stories/food/turmeric-winter-uses-haldi-recipes-12918778",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists reveal the hidden cost of losing weight too quickly",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "An 85-YO Artist’s Mission to Bring Culture and Creativity Back to Children’s Playtime",
+   "url": "https://thebetterindia.com/senior-citizens/nagpur-senior-citizen-artist-thakki-traditional-indian-dolls-12919523",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 18",
+   "url": "https://www.goodnewsnetwork.org/events061218/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "AI could spot early signs of Alzheimer’s in under a minute",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Ancient Romans may have loved this mysterious plant into extinction",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+   "source": "ScienceDaily",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "Engineers create revolutionary new sound technology that could transform music",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "How prehistoric poop may have changed life on Earth forever",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Your voice may reveal how fast your brain and body are aging",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A few days of high-fat eating could fuel inflammation for weeks",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "This australian frog has a hidden color-shifting superpower",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "See Mesmerizing Pictures of the Northern Lights Captured for Annual Contest",
+   "url": "https://nicenews.com/environment/northern-lights-photographer-2026-winners/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+   "source": "ScienceDaily",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "The Architect Who Turned Down a Swiss Job & Used Mock Tests to Crack UPSC With AIR 164",
+   "url": "https://thebetterindia.com/governance/ambika-raina-architect-switzerland-upsc-air-164-12917652",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Introducing Breathe Easy, India: Solutions for Cleaner Air, All in One Place",
+   "url": "https://thebetterindia.com/changemakers/breathe-easy-india-aqi-air-pollution-solutions-12918038",
+   "source": "The Better India",
+   "reason": "reading list, series teaser or gift guide"
+  },
+  {
+   "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+   "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+   "source": "Good News Network",
+   "reason": "politics"
+  },
+  {
+   "title": "‘Designing Vaccines Takes Time’: The 1947 Discovery of Zika and India’s Race Towards a Vaccine",
+   "url": "https://thebetterindia.com/health-care/india-first-zika-vaccine-phase-1-human-trials-12914455",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "No Architecture Degree, No Cement: This Couple Spent 3 Years Building a Traditional Homestay in Himachal",
+   "url": "https://thebetterindia.com/web-stories/sustainability/himachal-sainj-valley-kath-kuni-homestay-12916150",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Fluctuating blood pressure may be more dangerous than previously thought",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Your pet may not be the stress reliever you think it is",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "They Kept Asking Questions for 18 Months. What They Found Could Change India's Marital Rape Debate",
+   "url": "https://thebetterindia.com/governance/ncw-marital-rape-report-rti-femat-consultations-supreme-court-12916008",
+   "source": "The Better India",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "‘You Need Compassion’: How Narendra Dabholkar Took on Fake Godmen & ‘Miracles’ Without Mocking Anyone’s Faith",
+   "url": "https://thebetterindia.com/health-care/narendra-dabholkar-anti-superstition-law-maharashtra-12915808",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "The Grass That Once Kept Indian Homes Cool Is Also Used to Make Beautiful Handicrafts in Bihar",
+   "url": "https://thebetterindia.com/culture/sikki-grass-craft-bihar-khus-vetiver-12915610",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "See the Gujarat Village Where Not a Single Elder Eats Alone, and No One Has to Cook",
+   "url": "https://thebetterindia.com/culture/chandanki-gujarat-village-community-kitchen-elderly-watch-video-12911456",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Want to Start a Business But Have Little Money? 3 Founders Share How They Began",
+   "url": "https://thebetterindia.com/startup/start-a-business-with-no-external-funding-guide-indian-founders-12911891",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "How an Ex-IIT Bombay Researcher’s 26 Paintings Got 200+ Students Talking About Climate Change",
+   "url": "https://thebetterindia.com/sustainability/tanmay-shah-climate-change-art-borrowed-earth-12912199",
+   "source": "The Better India",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "Good News in History, December 16",
+   "url": "https://www.goodnewsnetwork.org/events061216/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "The secret to a longer life may involve less protein, not fewer calories",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "New Euro Banknotes Will Be an Ode to the Continent’s Birds — See the Cash Makeover",
+   "url": "https://nicenews.com/environment/new-euro-banknotes-birds/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "“Sing With Vinny”: Biker Dad Lifts Strangers’ Spirits by Blasting Pop Music on His Harley-Davidson",
+   "url": "https://nicenews.com/humanity/sing-with-vinny-motorcyclist-uplifting-stranger-pop-music/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Edible Spoons, Rs 100 Coaching & AI Lessons for Seniors: 12 Indian Startups We Loved in 2026",
+   "url": "https://thebetterindia.com/startup/indian-startups-2026-innovations-social-impact-12911648",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "For 10 Years, This Kerala Grandmother Has Been Teaching Children to Write Their First Letters in Sand",
+   "url": "https://thebetterindia.com/senior-citizens/kerala-grandmother-indira-amma-teaching-children-sand-12911645",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Morning, Afternoon or Evening: When Should You Go for a Walk to Avoid Peak Air Pollution This Winter?",
+   "url": "https://thebetterindia.com/health-care/best-time-walk-winter-air-pollution-aqi-12911199",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "India’s Top Trending Travel Destination for 2026 Has These 5 Experiences You Can’t Miss",
+   "url": "https://thebetterindia.com/travel/coorg-india-top-trending-travel-destination-experiences-guide-12910688",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Winter Is Coming for Your Balcony Garden and 8 Ways to Stop It",
+   "url": "https://thebetterindia.com/web-stories/gardening/winter-plant-care-urban-gardens-12896051",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "An Injured Olive Ridley Swims Again, Thanks to a Maharashtra Artist's Prosthetic Flipper",
+   "url": "https://thebetterindia.com/wildlife/maharashtra-artist-chandrakant-halyal-turtle-conservation-12907788",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 15",
+   "url": "https://www.goodnewsnetwork.org/events061215/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "From “French Leave” to “Irish Goodbyes”: Why You May Be Right to Exit a Party Without Saying Goodbye",
+   "url": "https://nicenews.com/culture/why-you-may-be-right-to-exit-a-party-without-saying-goodbye/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Bihar’s Valmiki Tiger Reserve Earns National Recognition as Tiger Numbers Rise From 10 to 54",
+   "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Who Owns the Rasgulla? How Bengal & Odisha Both Got GI Tags for the Sweet",
+   "url": "https://thebetterindia.com/culture/rasgulla-dispute-gi-tag-recipe-ownership-india-12899832",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "5 things Stanford scientists say you’re getting wrong about protein",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+   "source": "ScienceDaily",
+   "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "Diamonds aren’t forever at eight times the speed of sound",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035430.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "11 Indian Films That Told Stories of Courage, Culture & Communities This Year",
+   "url": "https://thebetterindia.com/culture/indian-films-forgotten-history-folk-heritage-2026-12895964",
+   "source": "The Better India",
+   "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall",
+   "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 13",
+   "url": "https://www.goodnewsnetwork.org/events061213/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+   "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-12-2026/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Riding the Blue Wave to Push Progressive Demands Forward",
+   "url": "https://www.yesmagazine.org/issues/2026/12/09/riding-the-blue-wave-to-push-progressive-demands-forward",
+   "source": "YES! Magazine",
+   "reason": "politics"
+  },
+  {
+   "title": "A record number of Latinas will serve in Congress",
+   "url": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
+   "source": "Good Good Good",
+   "reason": "politics"
+  }
+ ]
+}
