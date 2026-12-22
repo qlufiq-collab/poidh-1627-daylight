@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T22:30:22+00:00",
+ "checked_at": "2026-12-22T23:36:40+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,15 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 4,
- "rejected_count": 132,
+ "added": 0,
+ "rejected_count": 135,
  "rejected": [
+  {
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
@@ -69,6 +75,24 @@
    "title": "Dopamine expert explains the dangers of ‘work hard/play hard’ mentality and offers a different approach",
    "url": "https://www.upworthy.com/dopamine-expert-explains-the-dangers-of-work-hard-play-hard-mentality-and-offers-a-different-approach/",
    "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "If Democrats Want to Deliver “Affordability,” They Must Cancel Household Debt",
+   "url": "https://www.yesmagazine.org/opinion/2026/12/22/if-democrats-want-to-deliver-affordability-they-must-cancel-household-debt",
+   "source": "YES! Magazine",
+   "reason": "politics"
+  },
+  {
+   "title": "Medicare for All’s Prospects Are Better Than Ever, Economist Robert Pollin Says",
+   "url": "https://www.yesmagazine.org/opinion/2026/12/22/medicare-for-alls-prospects-are-better-than-ever-economist-robert-pollin-says",
+   "source": "YES! Magazine",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Profit-Seeking E-Book Companies Are Squeezing Public Libraries With Rising Rates",
+   "url": "https://www.yesmagazine.org/economic-power/2026/12/22/profit-seeking-e-book-companies-are-squeezing-public-libraries-with-rising-rates",
+   "source": "YES! Magazine",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -164,12 +188,6 @@
   {
    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
    "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
