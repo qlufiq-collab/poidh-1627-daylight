@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T14:33:23+00:00",
+ "checked_at": "2026-12-22T18:39:29+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,13 +14,43 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 0,
- "rejected_count": 137,
+ "added": 4,
+ "rejected_count": 132,
  "rejected": [
+  {
+   "title": "Costco cuts prices on toilet paper, coffee, steak, and more, passing most of its $489 million tariff refund back to members",
+   "url": "https://www.upworthy.com/costco-cuts-prices-on-toilet-paper-coffee-steak-and-more-passing-most-of-its-489-million-tariff-refund-back-to-members/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Dopamine expert explains the dangers of ‘work hard/play hard’ mentality and offers a different approach",
+   "url": "https://www.upworthy.com/dopamine-expert-explains-the-dangers-of-work-hard-play-hard-mentality-and-offers-a-different-approach/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Does Margaret really sound like a great-grandma again? A century of baby names offers some clues.",
+   "url": "https://www.upworthy.com/does-margaret-really-sound-like-a-great-grandma-again-a-century-of-baby-names-offers-some-clues/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "A New Shark Species Has Been Identified Off Kerala. What Do We Know About Its Survival?",
    "url": "https://thebetterindia.com/wildlife/indian-bramble-shark-new-species-kerala-deep-sea-12936721",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "30 Feel-Good Movies to Watch Over and Over Again",
+   "url": "https://nicenews.com/culture/feel-good-movies-to-watch-on-repeat/",
+   "source": "Nice News",
+   "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "Space Out in the Large Magellanic Cloud",
+   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -33,6 +63,18 @@
    "title": "Your Summer Gardening Routine May Not Work in Winter. 5 Things to Change",
    "url": "https://thebetterindia.com/gardening/winter-gardening-mistakes-to-avoid-12896225",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -96,6 +138,12 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
+   "title": "This bacteria-powered computer gets more powerful as it grows",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "NASA Awards Contracts to Expand Moon Base Development",
    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
    "source": "NASA",
@@ -114,45 +162,9 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-   "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
    "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
    "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Communication expert shares 2-step method for talking to people who never admit they’re wrong",
-   "url": "https://www.upworthy.com/how-to-talk-to-people-that-cant-admit-theyre-wrong-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Middle-class families share how much they have in their savings accounts and it’s eye-opening",
-   "url": "https://www.upworthy.com/middle-class-family-savings-revealed-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Granddaughter teaches 102-year-old grandpa and 89-year-old grandma how to order Uber Eats",
-   "url": "https://www.upworthy.com/granddaughter-teaches-102-year-old-grandpa-and-89-year-old-grandma-how-to-order-on-uber-eats-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Man shares how not getting a wedding invite made him end a 10-year friendship, and it struck a chord",
-   "url": "https://www.upworthy.com/man-shares-how-not-getting-wedding-invite-made-him-end-a-10-year-friendship-and-it-struck-a-chord-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Happiness expert explains why ‘imposter syndrome’ is a good thing and how to lean into it",
-   "url": "https://www.upworthy.com/arthur-brooks-explains-how-to-lean-into-imposter-syndrome-ex1/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -408,12 +420,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "30 Feel-Good Movies to Watch Over and Over Again",
-   "url": "https://nicenews.com/culture/feel-good-movies-to-watch-on-repeat/",
-   "source": "Nice News",
-   "reason": "listicle or engagement bait"
-  },
-  {
    "title": "Rafoogari: The Indian Art of Repairing Torn Sarees So Seamlessly, You Can Barely See the Stitch",
    "url": "https://thebetterindia.com/culture/rafoogari-invisible-darning-india-saree-repair-artisans-12911958",
    "source": "The Better India",
@@ -468,12 +474,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Ancient Romans may have loved this mysterious plant into extinction",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
-   "source": "ScienceDaily",
-   "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
    "title": "Engineers create revolutionary new sound technology that could transform music",
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
    "source": "ScienceDaily",
@@ -514,12 +514,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
    "source": "ScienceDaily",
    "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "The Architect Who Turned Down a Swiss Job & Used Mock Tests to Crack UPSC With AIR 164",
@@ -572,12 +566,6 @@
   {
    "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
@@ -798,12 +786,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035430.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "11 Indian Films That Told Stories of Courage, Culture & Communities This Year",
    "url": "https://thebetterindia.com/culture/indian-films-forgotten-history-folk-heritage-2026-12895964",
    "source": "The Better India",
@@ -822,21 +804,9 @@
    "reason": "horoscope, quiz or daily filler"
   },
   {
-   "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-   "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-12-2026/",
-   "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
    "title": "Riding the Blue Wave to Push Progressive Demands Forward",
    "url": "https://www.yesmagazine.org/issues/2026/12/09/riding-the-blue-wave-to-push-progressive-demands-forward",
    "source": "YES! Magazine",
-   "reason": "politics"
-  },
-  {
-   "title": "A record number of Latinas will serve in Congress",
-   "url": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
-   "source": "Good Good Good",
    "reason": "politics"
   }
  ]
