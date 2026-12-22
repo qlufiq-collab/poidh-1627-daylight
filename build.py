@@ -112,24 +112,21 @@ def fetch_source(src):
     return name, out, "ok: %d items" % len(out)
 
 
-def link_status(url):
-    """'ok', 'blocked' (publisher refuses bots, not proven dead) or 'dead'."""
-    for method in ("HEAD", "GET"):
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(url, headers=UA, method=method), timeout=20)
-            return "ok" if r.status < 400 else "dead"
-        except urllib.error.HTTPError as ex:
-            if ex.code in (404, 410):
-                return "dead"
-            if ex.code in (401, 403, 405, 406, 429, 503):
-                if method == "GET":
-                    return "blocked"
-                continue
-            return "dead"
-        except Exception:  # noqa: BLE001
-            if method == "GET":
-                return "blocked"
-    return "blocked"
+def probe(url):
+    """(status, preview image). Status is 'ok', 'blocked' (publisher refuses bots, not proven dead) or 'dead'."""
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(url, headers=dict(UA, Accept="text/html,*/*")), timeout=25)
+        page = r.read(400_000).decode("utf-8", "ignore")
+    except urllib.error.HTTPError as ex:
+        return ("dead" if ex.code in (404, 410, 500) else "blocked"), ""
+    except Exception:  # noqa: BLE001
+        return "blocked", ""
+    for tag in re.findall(r"<meta\b[^>]*>", page, re.I):
+        if re.search(r"""(property|name)=["'](og:image|twitter:image)["']""", tag, re.I):
+            m = re.search(r"""content=["'](https://[^"']+)["']""", tag, re.I)
+            if m:
+                return "ok", html.unescape(m.group(1))
+    return "ok", ""
 
 
 def norm_tokens(t):
@@ -188,13 +185,13 @@ def refresh():
         known.add(c["url"])
         fresh.append(c)
     with ThreadPoolExecutor(8) as ex:
-        statuses = list(ex.map(lambda c: link_status(c["url"]), fresh))
-    for c, st in zip(fresh, statuses):
+        probes = list(ex.map(lambda c: probe(c["url"]), fresh))
+    for c, (st, picture) in zip(fresh, probes):
         if st == "dead":
             rejected.append({"title": c["title"], "url": c["url"], "source": c["source"], "reason": "the link does not load"})
             continue
         c.update(slug=slugify(c["title"], c["url"]), link=st, category=F.category(c["title"], c["excerpt"]),
-                 signals=F.signals(c["title"], c["excerpt"]), first_seen=NOW.isoformat())
+                 signals=F.signals(c["title"], c["excerpt"]), first_seen=NOW.isoformat(), image=c["image"] or picture)
         old.append(c)
     keep = [s for s in old if (NOW - parse_date(s["published"])).days <= KEEP_DAYS]
     keep.sort(key=lambda s: s["published"], reverse=True)
@@ -357,6 +354,7 @@ def render():
             recent.append(s)
             per_source[s["source"]] = per_source.get(s["source"], 0) + 1
     edition = todays_edition(recent)
+    edition.sort(key=lambda s: not s.get("image"))  # the large card should have a picture
     cats = sorted({s["category"] for s in recent})
     sources_ok = sum(v.startswith("ok") for v in stats["sources"].values())
     deed = DEEDS[NOW.toordinal() % len(DEEDS)]
@@ -381,7 +379,8 @@ def render():
 <div class="controls"><div class="chips" role="group" aria-label="Filter by topic">{chips}</div>
 <label class="search"><span class="vh">Search stories</span><input type="search" id="q" placeholder="Search {len(recent)} stories"></label></div>
 <p id="none" class="none" hidden>Nothing matches. Try another word.</p>
-<div class="grid">{"".join(card(s) for s in recent)}</div></section>
+<div class="grid" id="stories">{"".join(card(s) for s in recent)}</div>
+<p class="more"><button type="button" class="btn ghost" id="more" hidden>Show more stories</button></p></section>
 """
     page = head("Daylight: good news that checks out", "Real good news from around the world, linked to the original source, filtered in the open and refreshed every three hours.",
                 SITE, SITE + "og.png", 0) + body + foot(0, stats)

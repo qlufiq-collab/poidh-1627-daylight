@@ -56,22 +56,29 @@
   // topic filter and search
   const cards = $$(".grid .card");
   const q = $("#q");
+  const more = $("#more");
+  const page = window.matchMedia("(max-width: 700px)").matches ? 8 : 18;
+  let limit = page;
   let cat = "all";
   function filter() {
     const needle = (q.value || "").trim().toLowerCase();
     let shown = 0;
     cards.forEach((c) => {
       const ok = (cat === "all" || c.dataset.cat === cat) && (!needle || c.dataset.text.includes(needle));
-      c.hidden = !ok;
-      c.classList.remove("wait");
       if (ok) shown += 1;
+      c.hidden = !ok || shown > limit;
+      c.classList.remove("wait");
     });
     $("#none").hidden = shown > 0;
+    more.hidden = shown <= limit;
+    more.textContent = "Show more stories (" + (shown - limit) + " left)";
   }
   if (q) {
-    q.addEventListener("input", filter);
+    more.addEventListener("click", () => { limit += page * 2; filter(); });
+    q.addEventListener("input", () => { limit = page; filter(); });
     $$(".chips button").forEach((b) => b.addEventListener("click", () => {
       cat = b.dataset.cat;
+      limit = page;
       $$(".chips button").forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
       filter();
     }));
@@ -80,10 +87,11 @@
   const surprise = $("#surprise");
   if (surprise) {
     surprise.addEventListener("click", () => {
-      const pool = cards.filter((c) => !c.hidden && !read.has(c.dataset.id));
+      const pool = cards.filter((c) => !read.has(c.dataset.id));
       const list = pool.length ? pool : cards;
       if (!list.length) return;
       const c = list[Math.floor(Math.random() * list.length)];
+      c.hidden = false;
       c.classList.remove("wait");
       c.scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" });
       c.classList.add("flash");
@@ -117,5 +125,6 @@
     });
   }
 
+  if (q) filter();
   paint();
 })();

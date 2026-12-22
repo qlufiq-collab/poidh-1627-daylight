@@ -42,7 +42,8 @@ h3{font-size:1.12rem;line-height:1.32;margin:.25em 0 .45em}
 .card h3 a:hover{color:var(--accent-text);text-decoration:underline}
 .card p{margin:.2em 0 .6em;font-size:.95rem;color:var(--muted)}
 .card.seen::after{content:"read";position:absolute;top:10px;right:10px;background:var(--leaf);color:#fff;font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:999px}
-@media (min-width:760px){.edition .card.big{grid-column:span 2;grid-row:span 2}.edition .card.big h3{font-size:1.7rem}.edition .card.big .thumb{aspect-ratio:auto;flex:1;min-height:260px}.edition .card.big .body{flex:0 0 auto}}
+@media (min-width:760px){.edition .card.big{grid-column:span 2}.edition .card.big h3{font-size:1.7rem}.edition .card.big:has(.thumb){grid-row:span 2}.edition .card.big .thumb{aspect-ratio:auto;flex:1;min-height:260px}.edition .card.big .body{flex:0 0 auto}}
+.more{text-align:center;margin-top:22px}
 .meta{display:flex;gap:6px 10px;flex-wrap:wrap;align-items:center;font-size:.8rem!important;color:var(--muted);margin:0 0 .3em!important}
 .tag{background:var(--bg2);color:var(--text);border-radius:999px;padding:1px 9px;font-weight:700}
 .cat-animals .tag{background:#ffd9a8;color:#3b2200}
