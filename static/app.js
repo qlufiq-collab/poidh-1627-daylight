@@ -60,11 +60,13 @@
   const page = window.matchMedia("(max-width: 700px)").matches ? 8 : 18;
   let limit = page;
   let cat = "all";
+  let place = "";
   function filter() {
     const needle = (q.value || "").trim().toLowerCase();
     let shown = 0;
     cards.forEach((c) => {
-      const ok = (cat === "all" || c.dataset.cat === cat) && (!needle || c.dataset.text.includes(needle));
+      const ok = (cat === "all" || c.dataset.cat === cat) && (!needle || c.dataset.text.includes(needle)) &&
+        (!place || c.dataset.place.split("|").includes(place));
       if (ok) shown += 1;
       c.hidden = !ok || shown > limit;
       c.classList.remove("wait");
@@ -81,6 +83,16 @@
       limit = page;
       $$(".chips button").forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
       filter();
+    }));
+  }
+
+  if (q) {
+    $$(".places button").forEach((b) => b.addEventListener("click", () => {
+      place = place === b.dataset.place ? "" : b.dataset.place;
+      $$(".places button").forEach((o) => o.setAttribute("aria-pressed", String(o.dataset.place === place)));
+      limit = page;
+      filter();
+      if (place) $("#all").scrollIntoView({ behavior: calm ? "auto" : "smooth" });
     }));
   }
 

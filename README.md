@@ -10,6 +10,7 @@ A public web app that shows only good news, each story linked to its original so
 
 - **Today's seven**: a small daily edition with an end, not an endless scroll.
 - Every story has its own page, its own share image and a "Why this is here" box.
+- **Good things by country**: pick a place and see only what happened there.
 - Topic filter, search, "Surprise me", RSS. Read marks stay in your browser; no account, no tracking.
 - Visitors can [suggest a story](../../issues/new?template=suggest-story.yml); a maintainer approves it with a label.
 

@@ -93,3 +93,33 @@ def category(title, excerpt):
         if rx.search(excerpt or ""):
             return name
     return "People"
+
+
+# Country named in a headline or summary. Ambiguous words (Turkey the bird, Jordan and Chad the names) are left out on purpose.
+PLACES = {
+    "United States": r"U\.S\.|US|USA|America[ns]*|Alabama|Alaska|Arizona|Arkansas|California\w*|Colorado|Connecticut|Florida|Georgia|Hawaii\w*|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York\w*|North Carolina|Ohio|Oklahoma|Oregon|Pennsylvania|Tennessee|Texas|Texan|Utah|Vermont|Virginia|Washington|Wisconsin|Wyoming|Boston|Chicago|Seattle|Orlando",
+    "United Kingdom": r"UK|U\.K\.|Britain|British|England|Englishman|Scotland|Scottish|Wales|Welsh|London",
+    "India": r"India[ns]*|Mumbai|Delhi|Kerala|Goan?|Rajasthan\w*|Maharashtra|Hyderabad|Nagaland|Kashmir|Assam|Bihar|Gujarat|Bengaluru|Himalayan?",
+    "Brazil": r"Brazil\w*|Rio", "Colombia": r"Colombia\w*|Bogot\w+", "Mexico": r"Mexic\w+|Baja", "Canada": r"Canad\w+|Toronto",
+    "Peru": r"Peru\w*", "Venezuela": r"Venezuela\w*|Orinoco", "Argentina": r"Argentin\w+", "Chile": r"Chile\w*", "Ecuador": r"Ecuador\w*",
+    "France": r"France|French|Paris", "Germany": r"German\w*|Berlin", "Italy": r"Ital(?:y|ian)\w*|Rome", "Spain": r"Spain|Spanish|Madrid",
+    "Netherlands": r"Netherlands|Dutch|Amsterdam", "Czechia": r"Czech\w*|Prague", "Poland": r"Poland|Warsaw", "Denmark": r"Denmark|Danish|Copenhagen",
+    "Norway": r"Norw\w+", "Sweden": r"Swed\w+", "Finland": r"Finland|Finnish", "Ireland": r"Ireland", "Portugal": r"Portug\w+",
+    "Greece": r"Gree(?:ce|k)", "Ukraine": r"Ukrain\w+", "Switzerland": r"Swi(?:ss|tzerland)", "Austria": r"Austria\w*|Vienna",
+    "China": r"Chin(?:a|ese)", "Japan": r"Japan\w*|Tokyo", "South Korea": r"South Korea\w*|Seoul", "Bangladesh": r"Bangladesh\w*", "Pakistan": r"Pakistan\w*|Islamabad",
+    "Sri Lanka": r"Sri Lanka\w*", "Nepal": r"Nepal\w*", "Thailand": r"Thai(?:land)?", "Vietnam": r"Vietnam\w*", "Indonesia": r"Indonesia\w*|Bali", "Philippines": r"Philippin\w+|Filipino",
+    "Australia": r"Australia\w*|Brisbane|Sydney|Melbourne", "New Zealand": r"New Zealand\w*|Maori",
+    "Kenya": r"Kenya\w*", "Nigeria": r"Nigeria\w*", "South Africa": r"South Africa\w*", "Ghana": r"Ghana\w*", "Ethiopia": r"Ethiopia\w*", "Tanzania": r"Tanzania\w*",
+    "Uganda": r"Uganda\w*", "Rwanda": r"Rwanda\w*", "Sierra Leone": r"Sierra Leone\w*", "Senegal": r"Senegal\w*", "Morocco": r"Morocc\w+", "Egypt": r"Egypt\w*",
+    "Lebanon": r"Leban\w+", "Syria": r"Syria\w*", "Palestine": r"Palestin\w+|Gaza", "Israel": r"Israel\w*", "Iran": r"Iran(?:ian)?", "Saudi Arabia": r"Saudi",
+}
+PLACE_RE = [(name, re.compile(r"(?<![\w-])(?:" + rx + r")(?![\w-])")) for name, rx in PLACES.items()]
+
+
+def places(title, excerpt):
+    """Countries named in the headline first, otherwise in the summary (at most two)."""
+    for text in (title or "", excerpt or ""):
+        found = [(m.start(), name) for name, rx in PLACE_RE for m in [rx.search(text)] if m]
+        if found:
+            return [name for _, name in sorted(found)][:2]
+    return []

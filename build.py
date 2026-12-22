@@ -264,7 +264,7 @@ def head(title, desc, url, image, depth, extra=""):
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="{rel or './'}"><span class="sun" aria-hidden="true"></span>Daylight</a>
-<nav aria-label="Site"><a href="{rel or './'}#today">Today</a><a href="{rel or './'}#all">All stories</a><a href="{rel}how/">How it works</a></nav></header>
+<nav aria-label="Site"><a href="{rel or './'}#today">Today</a><a href="{rel or './'}#world">World</a><a href="{rel or './'}#all">All stories</a><a href="{rel}how/">How it works</a></nav></header>
 <main id="main">
 """
 
@@ -288,9 +288,11 @@ def card(s, depth=0, big=False):
     img = (f'<a class="thumb" href="{rel}s/{s["slug"]}/" tabindex="-1" aria-hidden="true"><img src="{E(s["image"])}" alt="" loading="lazy" decoding="async"></a>'
            if s.get("image") else "")
     check = "link checked" if s.get("link") == "ok" else "publisher blocks bots; link not auto-checked"
-    return (f'<article class="card{" big" if big else ""} cat-{s["category"].lower()}" data-cat="{s["category"]}" data-id="{s["slug"]}" '
+    where = F.places(s["title"], s["excerpt"])
+    where_html = '<span class="where">' + E(" · ".join(where)) + "</span>" if where else ""
+    return (f'<article class="card{" big" if big else ""} cat-{s["category"].lower()}" data-cat="{s["category"]}" data-place="{"|".join(where)}" data-id="{s["slug"]}" '
             f'data-text="{E((s["title"] + " " + s["source"] + " " + s["excerpt"]).lower())}">{img}<div class="body">'
-            f'<p class="meta"><span class="tag">{s["category"]}</span><span>{E(s["source"])}</span><span>{ago(s["published"])}</span></p>'
+            f'<p class="meta"><span class="tag">{s["category"]}</span><span>{E(s["source"])}</span><span>{ago(s["published"])}</span>{where_html}</p>'
             f'<h3><a href="{rel}s/{s["slug"]}/">{E(s["title"])}</a></h3><p>{E(s["excerpt"])}</p>'
             f'<p class="act"><a class="src" href="{E(s["url"])}" rel="noopener noreferrer">Read at {E(s["source"])}</a>'
             f'<button type="button" class="share" data-url="{rel}s/{s["slug"]}/" data-title="{E(s["title"])}">Pass it on</button>'
@@ -361,6 +363,13 @@ def render():
     chips = '<button type="button" data-cat="all" aria-pressed="true">Everything</button>' + "".join(
         f'<button type="button" data-cat="{c}" aria-pressed="false">{c}</button>' for c in cats)
 
+    place_count = {}
+    for s in recent:
+        for p in F.places(s["title"], s["excerpt"]):
+            place_count[p] = place_count.get(p, 0) + 1
+    world = "".join(f'<button type="button" data-place="{E(p)}" aria-pressed="false">{E(p)} <b>{n}</b></button>'
+                    for p, n in sorted(place_count.items(), key=lambda kv: (-kv[1], kv[0])))
+
     body = f"""<section class="hero">
 <img class="art" src="art.jpg" width="1200" height="630" alt="Illustration: open hands releasing glowing paper cranes into a sunrise sky over a green valley.">
 <div class="words"><h1>Good news that checks out.</h1>
@@ -374,6 +383,10 @@ def render():
 <div class="edition">{"".join(card(s, big=(i == 0)) for i, s in enumerate(edition))}</div>
 <div class="done"><h3>That is your good news for today.</h3><p>No infinite scroll here. If you want to carry some of it into the day:</p>
 <p class="deed">{E(deed)}</p><p>Seen something good yourself? <a href="{REPO}/issues/new?template=suggest-story.yml">Suggest a story</a>.</p></div></section>
+
+<section id="world" aria-labelledby="h-world"><h2 id="h-world">Good things from {len(place_count)} countries</h2>
+<p class="progress">Pick a place. Places are read from the headline and summary of each story.</p>
+<div class="places" role="group" aria-label="Filter by country">{world}</div></section>
 
 <section id="all" aria-labelledby="h-all"><h2 id="h-all">All stories</h2>
 <div class="controls"><div class="chips" role="group" aria-label="Filter by topic">{chips}</div>

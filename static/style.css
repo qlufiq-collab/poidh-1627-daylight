@@ -62,7 +62,13 @@ h3{font-size:1.12rem;line-height:1.32;margin:.25em 0 .45em}
 .done h3{font-size:1.4rem}
 .deed{font-size:1.15rem;font-weight:700}
 .controls{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-bottom:18px}
-.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips,.places{display:flex;gap:8px;flex-wrap:wrap}
+.places button{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:6px 12px;font:600 .9rem system-ui,sans-serif;cursor:pointer;transition:transform .15s ease}
+.places button:hover{transform:translateY(-2px);border-color:var(--accent)}
+.places b{color:var(--accent-text);margin-left:4px}
+.places button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#2a1a00}
+.places button[aria-pressed=true] b{color:#2a1a00}
+.where{font-weight:700}
 .chips button{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:7px 14px;font:600 .9rem system-ui,sans-serif;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
 .search{flex:1 1 220px;max-width:340px}
