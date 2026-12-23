@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T10:30:18+00:00",
+ "checked_at": "2026-12-23T14:28:03+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,15 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 2,
- "rejected_count": 138,
+ "added": 3,
+ "rejected_count": 137,
  "rejected": [
+  {
+   "title": "How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials",
+   "url": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
    "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
@@ -804,12 +810,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Bihar’s Valmiki Tiger Reserve Earns National Recognition as Tiger Numbers Rise From 10 to 54",
-   "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
    "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
    "source": "ScienceDaily",
@@ -832,12 +832,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Good News in History, December 13",
-   "url": "https://www.goodnewsnetwork.org/events061213/",
-   "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "Riding the Blue Wave to Push Progressive Demands Forward",
