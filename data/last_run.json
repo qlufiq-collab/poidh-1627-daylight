@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T03:30:19+00:00",
+ "checked_at": "2026-12-23T06:40:18+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -15,8 +15,26 @@
  },
  "candidates": 370,
  "added": 2,
- "rejected_count": 137,
+ "rejected_count": 138,
  "rejected": [
+  {
+   "title": "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
+   "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors",
+   "url": "https://thebetterindia.com/conservation/nature/anini-arunachal-northeast-first-astro-tourism-observatory-12938589",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
   {
    "title": "Musician dresses as ‘Spider-Man’ and sings heartbreaking songs on a street corner. He’s gaining fans by the minute.",
    "url": "https://www.upworthy.com/musician-dresses-as-spider-man-and-sings-heartbreaking-songs-on-a-street-corner-hes-gaining-fans-by-the-minute/",
@@ -200,12 +218,6 @@
   {
    "title": "NASA Looks Ahead to Moon Base Mission Control",
    "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
    "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
@@ -820,12 +832,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "11 Indian Films That Told Stories of Courage, Culture & Communities This Year",
-   "url": "https://thebetterindia.com/culture/indian-films-forgotten-history-folk-heritage-2026-12895964",
-   "source": "The Better India",
-   "reason": "listicle or engagement bait"
   },
   {
    "title": "Good News in History, December 13",
