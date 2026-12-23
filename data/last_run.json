@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T23:36:40+00:00",
+ "checked_at": "2026-12-23T03:30:19+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,39 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 0,
- "rejected_count": 135,
+ "added": 2,
+ "rejected_count": 137,
  "rejected": [
+  {
+   "title": "Musician dresses as ‘Spider-Man’ and sings heartbreaking songs on a street corner. He’s gaining fans by the minute.",
+   "url": "https://www.upworthy.com/musician-dresses-as-spider-man-and-sings-heartbreaking-songs-on-a-street-corner-hes-gaining-fans-by-the-minute/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Expert says psychology behind YouTube’s ‘Skip Ad’ button is sneakier than you think",
+   "url": "https://www.upworthy.com/expert-says-psychology-behind-youtubes-skip-ad-button-is-sneakier-than-you-think/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Lost hiker broke into a cabin to survive a subzero night. The owner has a surprising reaction.",
+   "url": "https://www.upworthy.com/pn-lost-hiker-breaks-into-cabin-mount-elbert-owner-reaction/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A Monkees audition ad asked for ‘insane boys.’ The fine print tells you who the producers wanted exactly.",
+   "url": "https://www.upworthy.com/a-monkees-audition-ad-asked-for-insane-boys-the-fine-print-tells-you-who-the-producers-wanted-exactly/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Adventurous Gingerbread Man Escapes From Missouri Kindergarten Class to Travel the World",
+   "url": "https://nicenews.com/humanity/kindergarten-gingerbread-man-travels-world/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
@@ -63,18 +93,6 @@
    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
    "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Costco cuts prices on toilet paper, coffee, steak, and more, passing most of its $489 million tariff refund back to members",
-   "url": "https://www.upworthy.com/costco-cuts-prices-on-toilet-paper-coffee-steak-and-more-passing-most-of-its-489-million-tariff-refund-back-to-members/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Dopamine expert explains the dangers of ‘work hard/play hard’ mentality and offers a different approach",
-   "url": "https://www.upworthy.com/dopamine-expert-explains-the-dangers-of-work-hard-play-hard-mentality-and-offers-a-different-approach/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -808,12 +826,6 @@
    "url": "https://thebetterindia.com/culture/indian-films-forgotten-history-folk-heritage-2026-12895964",
    "source": "The Better India",
    "reason": "listicle or engagement bait"
-  },
-  {
-   "title": "After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall",
-   "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Good News in History, December 13",
