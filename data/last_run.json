@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T14:28:03+00:00",
+ "checked_at": "2026-12-23T18:00:24+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,13 +14,103 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 3,
- "rejected_count": 137,
+ "added": 4,
+ "rejected_count": 138,
  "rejected": [
   {
    "title": "How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials",
    "url": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
+   "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+   "source": "Good News Network",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "California brought back beavers for the first time in 70 years, and the results are already amazing",
+   "url": "https://www.upworthy.com/beavers-reintroduced-after-70-years-into-california-sustainability-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "19 viral photos show what happens after drinking 1, 2, and 3 glasses of wine",
+   "url": "https://www.upworthy.com/19-photos-show-what-happens-after-drinking-1-2-and-3-glasses-of-wine-ex1/",
+   "source": "Upworthy",
+   "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "A guy revealed the 12 simple things that make men happy and it’s 100% accurate",
+   "url": "https://www.upworthy.com/guy-reveals-12-simple-things-that-make-men-happy-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "People are praising 96-year-old grandma’s advice to ‘separate your actions from your feelings’",
+   "url": "https://www.upworthy.com/96-year-old-grandmas-advice-on-feelings-vs-actions-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Video of two brothers Irish step dancing to Beyoncé’s country hit ‘Texas Hold ‘Em’ is pure delight",
+   "url": "https://www.upworthy.com/irish-brothers-step-dance-to-beyonce-texas-hold-em-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A passionate defense of Seattle’s snow ineptitude, from a Washingtonian who spent 12 years in the Midwest",
+   "url": "https://www.upworthy.com/a-passionate-defense-of-seattles-snow-ineptitude-from-a-washingtonian-who-spent-12-years-in-the-midwest/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Dad learns identity of his secret kidney donor, and his family has known her since 2009",
+   "url": "https://www.upworthy.com/pn-dad-anonymous-kidney-donor-neighbor-babysitter/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "George Washington had a secret ‘medicine’ lab. It was actually making invisible ink for his spies.",
+   "url": "https://www.upworthy.com/george-washington-had-a-secret-medicine-lab-it-was-actually-making-invisible-ink-for-his-spies/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Experts say that a common speech pattern can be a sign of ADHD",
+   "url": "https://www.upworthy.com/experts-say-that-a-common-speech-pattern-can-be-a-sign-of-adhd/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Christmas in Low Earth Orbit",
+   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -42,34 +132,16 @@
    "reason": "horoscope, quiz or daily filler"
   },
   {
+   "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "source": "NASA",
    "reason": "horoscope, quiz or daily filler"
-  },
-  {
-   "title": "Musician dresses as ‘Spider-Man’ and sings heartbreaking songs on a street corner. He’s gaining fans by the minute.",
-   "url": "https://www.upworthy.com/musician-dresses-as-spider-man-and-sings-heartbreaking-songs-on-a-street-corner-hes-gaining-fans-by-the-minute/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Expert says psychology behind YouTube’s ‘Skip Ad’ button is sneakier than you think",
-   "url": "https://www.upworthy.com/expert-says-psychology-behind-youtubes-skip-ad-button-is-sneakier-than-you-think/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Lost hiker broke into a cabin to survive a subzero night. The owner has a surprising reaction.",
-   "url": "https://www.upworthy.com/pn-lost-hiker-breaks-into-cabin-mount-elbert-owner-reaction/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A Monkees audition ad asked for ‘insane boys.’ The fine print tells you who the producers wanted exactly.",
-   "url": "https://www.upworthy.com/a-monkees-audition-ad-asked-for-insane-boys-the-fine-print-tells-you-who-the-producers-wanted-exactly/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Adventurous Gingerbread Man Escapes From Missouri Kindergarten Class to Travel the World",
@@ -87,36 +159,6 @@
    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
    "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Male bowerbirds create color-coded ‘bachelor pads’ using human trash. They’re surprisingly beautiful.",
-   "url": "https://www.upworthy.com/male-bowerbirds-create-color-coded-bachelor-pads-using-human-trash-theyre-surprisingly-beautiful/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "In 1974, a nun put a groovy spin on ‘The Lord’s Prayer.’ It made the Billboard Hot 100.",
-   "url": "https://www.upworthy.com/in-1974-a-nun-put-a-groovy-spin-on-the-lords-prayer-it-made-the-billboard-hot-100/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Strangers rated their first conversation. Each missed something the other person felt.",
-   "url": "https://www.upworthy.com/strangers-rated-their-first-conversation-each-missed-something-the-other-person-felt/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "10-year-old Texas boy thinks he’s going to routine foster hearing. Then he gets a Christmas surprise.",
-   "url": "https://www.upworthy.com/10-year-old-texas-boy-thinks-hes-going-to-routine-foster-hearing-then-he-gets-a-christmas-surprise/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "In 1966, John Denver gave a song away for Christmas. It became Peter, Paul and Mary’s biggest hit.",
-   "url": "https://www.upworthy.com/in-1966-john-denver-gave-a-song-away-for-christmas-it-became-peter-paul-and-marys-biggest-hit/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -159,6 +201,18 @@
    "title": "Space Out in the Large Magellanic Cloud",
    "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
    "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A bizarre contagious cancer is spreading from fish to fish",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -219,18 +273,6 @@
    "title": "This bacteria-powered computer gets more powerful as it grows",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA Awards Contracts to Expand Moon Base Development",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA Looks Ahead to Moon Base Mission Control",
-   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -414,12 +456,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Rising seas are quietly swallowing thousands of acres of American farmland",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035457.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
    "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
    "source": "The Better India",
@@ -542,12 +578,6 @@
   {
    "title": "How prehistoric poop may have changed life on Earth forever",
    "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Your voice may reveal how fast your brain and body are aging",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
@@ -708,18 +738,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "The secret to a longer life may involve less protein, not fewer calories",
    "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
    "source": "ScienceDaily",
@@ -816,22 +834,10 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "5 things Stanford scientists say you’re getting wrong about protein",
    "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
    "source": "ScienceDaily",
    "reason": "listicle or engagement bait"
-  },
-  {
-   "title": "Diamonds aren’t forever at eight times the speed of sound",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Riding the Blue Wave to Push Progressive Demands Forward",
