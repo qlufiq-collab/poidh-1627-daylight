@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T06:40:18+00:00",
+ "checked_at": "2026-12-23T10:30:18+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -28,6 +28,12 @@
    "url": "https://thebetterindia.com/conservation/nature/anini-arunachal-northeast-first-astro-tourism-observatory-12938589",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 23",
+   "url": "https://www.goodnewsnetwork.org/events061223/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
@@ -174,7 +180,7 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink",
+   "title": "At 26, She Learned to Stop Laughing Loudly in Uniform. Today, This IPS Officer Wants No Woman to Shrink",
    "url": "https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
@@ -800,12 +806,6 @@
   {
    "title": "Bihar’s Valmiki Tiger Reserve Earns National Recognition as Tiger Numbers Rise From 10 to 54",
    "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Who Owns the Rasgulla? How Bengal & Odisha Both Got GI Tags for the Sweet",
-   "url": "https://thebetterindia.com/culture/rasgulla-dispute-gi-tag-recipe-ownership-india-12899832",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
   },
