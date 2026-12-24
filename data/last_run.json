@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T09:30:23+00:00",
+ "checked_at": "2026-12-24T10:59:21+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,13 +14,19 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 3,
+ "added": 0,
  "rejected_count": 134,
  "rejected": [
   {
    "title": "After Losing His Parents, He Built a Support System for Seniors Living Alone",
    "url": "https://thebetterindia.com/senior-citizens/tarun-sharma-yodda-eldercare-emergency-care-12937200",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -208,12 +214,6 @@
    "url": "https://nicenews.com/culture/feel-good-movies-to-watch-on-repeat/",
    "source": "Nice News",
    "reason": "listicle or engagement bait"
-  },
-  {
-   "title": "Space Out in the Large Magellanic Cloud",
-   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
