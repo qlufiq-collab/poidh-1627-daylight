@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T05:30:23+00:00",
+ "checked_at": "2026-12-24T09:30:23+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -10,13 +10,31 @@
   "Upworthy": "ok: 10 items",
   "The Better India": "ok: 50 items",
   "ScienceDaily": "ok: 60 items",
-  "NASA": "failed: HTTP Error 429: Too Many Requests",
+  "NASA": "ok: 10 items",
   "YES! Magazine": "ok: 50 items"
  },
- "candidates": 360,
- "added": 2,
- "rejected_count": 126,
+ "candidates": 370,
+ "added": 3,
+ "rejected_count": 134,
  "rejected": [
+  {
+   "title": "After Losing His Parents, He Built a Support System for Seniors Living Alone",
+   "url": "https://thebetterindia.com/senior-citizens/tarun-sharma-yodda-eldercare-emergency-care-12937200",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 24",
+   "url": "https://www.goodnewsnetwork.org/events061224/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
   {
    "title": "Ethan Hawke lovingly explains why dogs ‘get life’ more than most humans do",
    "url": "https://www.upworthy.com/ethan-hawke-lovingly-explains-why-dogs-get-life-more-than-most-humans-do/",
@@ -72,10 +90,28 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
    "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
    "source": "Good News Network",
    "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Christmas in Low Earth Orbit",
+   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
@@ -114,9 +150,33 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
+   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
    "title": "Adventurous Gingerbread Man Escapes From Missouri Kindergarten Class to Travel the World",
    "url": "https://nicenews.com/humanity/kindergarten-gingerbread-man-travels-world/",
    "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -148,6 +208,12 @@
    "url": "https://nicenews.com/culture/feel-good-movies-to-watch-on-repeat/",
    "source": "Nice News",
    "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "Space Out in the Large Magellanic Cloud",
+   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
@@ -684,12 +750,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "“Sing With Vinny”: Biker Dad Lifts Strangers’ Spirits by Blasting Pop Music on His Harley-Davidson",
-   "url": "https://nicenews.com/humanity/sing-with-vinny-motorcyclist-uplifting-stranger-pop-music/",
-   "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
    "source": "ScienceDaily",
@@ -716,18 +776,6 @@
   {
    "title": "India’s Top Trending Travel Destination for 2026 Has These 5 Experiences You Can’t Miss",
    "url": "https://thebetterindia.com/travel/coorg-india-top-trending-travel-destination-experiences-guide-12910688",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Winter Is Coming for Your Balcony Garden and 8 Ways to Stop It",
-   "url": "https://thebetterindia.com/web-stories/gardening/winter-plant-care-urban-gardens-12896051",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "An Injured Olive Ridley Swims Again, Thanks to a Maharashtra Artist's Prosthetic Flipper",
-   "url": "https://thebetterindia.com/wildlife/maharashtra-artist-chandrakant-halyal-turtle-conservation-12907788",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
   },
