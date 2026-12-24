@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T00:30:25+00:00",
+ "checked_at": "2026-12-24T02:00:07+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,33 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 5,
- "rejected_count": 136,
+ "added": 1,
+ "rejected_count": 135,
  "rejected": [
+  {
+   "title": "Dad and daughter’s Christmas ‘Magic Potty’ has collected 12,468 pounds of food for families",
+   "url": "https://www.upworthy.com/dad-and-daughters-christmas-magic-potty-has-collected-12468-pounds-of-food-for-families/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A 1920s kitchen borrowed a trick from railway dining cars. Every scoop had its own place.",
+   "url": "https://www.upworthy.com/a-1920s-kitchen-borrowed-a-trick-from-railway-dining-cars-every-scoop-had-its-own-place/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "3-D pelvic floor demonstration has women in their 40s, 50s, and 60s lamenting what they were never taught",
+   "url": "https://www.upworthy.com/3-d-pelvic-floor-demonstration-has-women-in-their-40s-50s-and-60s-lamenting-what-they-were-never-taught/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Two dams came down after a century. Then scientists found a ‘Lazarus’ fish upriver.",
+   "url": "https://www.upworthy.com/two-dams-came-down-after-a-century-then-scientists-found-a-lazarus-fish-upriver/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "11 expert-backed phrases to handle family tension during the holidays",
    "url": "https://www.upworthy.com/11-expert-backed-phrases-to-handle-family-tension-during-the-holidays/",
@@ -36,45 +60,15 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "The roar at the start of an MGM movie has a surprisingly complicated family tree",
-   "url": "https://www.upworthy.com/the-roar-at-the-start-of-an-mgm-movie-has-a-surprisingly-complicated-family-tree/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Heading to the Theater This Christmas? 5 Blockbusters to Add to Your Watch List",
    "url": "https://nicenews.com/culture/christmas-blockbusters-2026/",
    "source": "Nice News",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Scientists discover what dogs actually prefer over being called a ‘good boy’",
-   "url": "https://www.upworthy.com/scientists-discover-what-dogs-actually-prefer-over-being-called-a-good-boy/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A Finnish baby box includes clothes and a mattress. It began in the 1930s with a specific public need.",
-   "url": "https://www.upworthy.com/a-finnish-baby-box-includes-clothes-and-a-mattress-it-began-in-the-1930s-with-a-specific-public-need/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "The Bee Gees wrote ‘Heartbreaker’ for Dionne Warwick. Barry’s voice is hiding in plain sight.",
-   "url": "https://www.upworthy.com/the-bee-gees-wrote-heartbreaker-for-dionne-warwick-barrys-voice-is-hiding-in-plain-sight/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials",
    "url": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
    "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "9 common English words and phrases that take on entirely different meanings in England",
-   "url": "https://www.upworthy.com/9-common-london-vs-america-phrases-ex1/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
