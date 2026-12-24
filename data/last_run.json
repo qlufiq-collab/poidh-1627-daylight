@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T02:00:07+00:00",
+ "checked_at": "2026-12-24T05:30:23+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -10,13 +10,19 @@
   "Upworthy": "ok: 10 items",
   "The Better India": "ok: 50 items",
   "ScienceDaily": "ok: 60 items",
-  "NASA": "ok: 10 items",
+  "NASA": "failed: HTTP Error 429: Too Many Requests",
   "YES! Magazine": "ok: 50 items"
  },
- "candidates": 370,
- "added": 1,
- "rejected_count": 135,
+ "candidates": 360,
+ "added": 2,
+ "rejected_count": 126,
  "rejected": [
+  {
+   "title": "Ethan Hawke lovingly explains why dogs ‘get life’ more than most humans do",
+   "url": "https://www.upworthy.com/ethan-hawke-lovingly-explains-why-dogs-get-life-more-than-most-humans-do/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "Dad and daughter’s Christmas ‘Magic Potty’ has collected 12,468 pounds of food for families",
    "url": "https://www.upworthy.com/dad-and-daughters-christmas-magic-potty-has-collected-12468-pounds-of-food-for-families/",
@@ -54,12 +60,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Judy Garland refused to sing the depressing original lyrics to ‘Have Yourself a Merry Little Christmas’",
-   "url": "https://www.upworthy.com/judy-garland-refused-to-sing-gloomy-original-version-of-have-yourself-a-merry-little-christmas/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Heading to the Theater This Christmas? 5 Blockbusters to Add to Your Watch List",
    "url": "https://nicenews.com/culture/christmas-blockbusters-2026/",
    "source": "Nice News",
@@ -72,28 +72,10 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
    "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
    "source": "Good News Network",
    "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Christmas in Low Earth Orbit",
-   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
@@ -132,33 +114,9 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-   "source": "NASA",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
    "title": "Adventurous Gingerbread Man Escapes From Missouri Kindergarten Class to Travel the World",
    "url": "https://nicenews.com/humanity/kindergarten-gingerbread-man-travels-world/",
    "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -190,12 +148,6 @@
    "url": "https://nicenews.com/culture/feel-good-movies-to-watch-on-repeat/",
    "source": "Nice News",
    "reason": "listicle or engagement bait"
-  },
-  {
-   "title": "Space Out in the Large Magellanic Cloud",
-   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
@@ -243,12 +195,6 @@
    "title": "Good News in History, December 22",
    "url": "https://www.goodnewsnetwork.org/events061222/",
    "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
-   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-   "source": "NASA",
    "reason": "horoscope, quiz or daily filler"
   },
   {
