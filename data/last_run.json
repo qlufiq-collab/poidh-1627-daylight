@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T20:56:51+00:00",
+ "checked_at": "2026-12-24T00:30:25+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,39 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 1,
- "rejected_count": 138,
+ "added": 5,
+ "rejected_count": 136,
  "rejected": [
+  {
+   "title": "11 expert-backed phrases to handle family tension during the holidays",
+   "url": "https://www.upworthy.com/11-expert-backed-phrases-to-handle-family-tension-during-the-holidays/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "‘New Wavers vs. Rockers’ segment from a 1985 news report has Gen X reminiscing and a tiny bit baffled",
+   "url": "https://www.upworthy.com/new-wavers-vs-rockers-segment-from-a-1985-news-report-has-gen-x-reminiscing-and-a-tiny-bit-baffled/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Judy Garland refused to sing the depressing original lyrics to ‘Have Yourself a Merry Little Christmas’",
+   "url": "https://www.upworthy.com/judy-garland-refused-to-sing-gloomy-original-version-of-have-yourself-a-merry-little-christmas/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "The roar at the start of an MGM movie has a surprisingly complicated family tree",
+   "url": "https://www.upworthy.com/the-roar-at-the-start-of-an-mgm-movie-has-a-surprisingly-complicated-family-tree/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Heading to the Theater This Christmas? 5 Blockbusters to Add to Your Watch List",
+   "url": "https://nicenews.com/culture/christmas-blockbusters-2026/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "Scientists discover what dogs actually prefer over being called a ‘good boy’",
    "url": "https://www.upworthy.com/scientists-discover-what-dogs-actually-prefer-over-being-called-a-good-boy/",
@@ -48,24 +78,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "What makes kids popular in high school? Researchers found they share the same personality trait.",
-   "url": "https://www.upworthy.com/what-makes-kids-popular-in-high-school-researchers-found-they-share-same-personality-trait-ex1-2/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Want your home to be ‘the house’ for your teens? Mom shares her 4 secret tricks.",
-   "url": "https://www.upworthy.com/mom-shares-4-secrets-tricks-to-create-safe-spot-for-teens-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
-   "url": "https://www.upworthy.com/bride-finds-perfect-wedding-dress-for-3-dollars-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
    "source": "NASA",
@@ -76,18 +88,6 @@
    "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
    "source": "Good News Network",
    "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "California brought back beavers for the first time in 70 years, and the results are already amazing",
-   "url": "https://www.upworthy.com/beavers-reintroduced-after-70-years-into-california-sustainability-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "19 viral photos show what happens after drinking 1, 2, and 3 glasses of wine",
-   "url": "https://www.upworthy.com/19-photos-show-what-happens-after-drinking-1-2-and-3-glasses-of-wine-ex1/",
-   "source": "Upworthy",
-   "reason": "listicle or engagement bait"
   },
   {
    "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
@@ -261,12 +261,6 @@
    "title": "Why Expect Holiday Traditions to Stay the Same, Even as Life Continually Changes?",
    "url": "https://nicenews.com/culture/why-expect-holiday-traditions-stay-same-even-as-life-continually-changes/",
    "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -813,12 +807,6 @@
    "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
    "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "From “French Leave” to “Irish Goodbyes”: Why You May Be Right to Exit a Party Without Saying Goodbye",
-   "url": "https://nicenews.com/culture/why-you-may-be-right-to-exit-a-party-without-saying-goodbye/",
-   "source": "Nice News",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
