@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T15:00:22+00:00",
+ "checked_at": "2026-12-24T19:00:23+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,8 +14,8 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 1,
- "rejected_count": 134,
+ "added": 4,
+ "rejected_count": 135,
  "rejected": [
   {
    "title": "‘I Want to Become a Farmer’: How One Pune School Is Changing the Way Children See Agriculture",
@@ -30,9 +30,45 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
+   "title": "Mom took her teenage son to the ER, and the doctor seriously doubted their relationship",
+   "url": "https://www.upworthy.com/er-doctor-surprised-by-young-mom-of-teenage-son-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "17 Great Depression recipes people still cook today during hard times",
+   "url": "https://www.upworthy.com/17-great-depression-recipes-people-still-cook-today-during-hard-times-ex1-3/",
+   "source": "Upworthy",
+   "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "Comedian nails the differences in how each generation arrives at someone’s home",
+   "url": "https://www.upworthy.com/how-generations-arrive-at-someones-home-differently-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Grandma offers wake-up call for grandparents who can’t stop buying the grandkids presents",
+   "url": "https://www.upworthy.com/grandma-offers-wake-up-call-for-buying-too-many-gifts-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "12 times people completely misunderstood what an acronym or emoji actually means",
+   "url": "https://www.upworthy.com/12-times-people-completely-misunderstood-what-an-acronym-or-emoji-actually-meant-ex1/",
+   "source": "Upworthy",
+   "reason": "listicle or engagement bait"
+  },
+  {
    "title": "Did Gajar Ka Halwa Come From Persia? Tracing the History of This Winter Dessert",
    "url": "https://thebetterindia.com/food/history-of-gajar-ka-halwa-winter-delicacy-12938306",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -52,6 +88,18 @@
    "url": "https://www.goodnewsnetwork.org/events061224/",
    "source": "Good News Network",
    "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists discover a surprisingly human trait in baboons",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
@@ -78,27 +126,9 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "3-D pelvic floor demonstration has women in their 40s, 50s, and 60s lamenting what they were never taught",
-   "url": "https://www.upworthy.com/3-d-pelvic-floor-demonstration-has-women-in-their-40s-50s-and-60s-lamenting-what-they-were-never-taught/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Two dams came down after a century. Then scientists found a ‘Lazarus’ fish upriver.",
-   "url": "https://www.upworthy.com/two-dams-came-down-after-a-century-then-scientists-found-a-lazarus-fish-upriver/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "11 expert-backed phrases to handle family tension during the holidays",
-   "url": "https://www.upworthy.com/11-expert-backed-phrases-to-handle-family-tension-during-the-holidays/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "‘New Wavers vs. Rockers’ segment from a 1985 news report has Gen X reminiscing and a tiny bit baffled",
-   "url": "https://www.upworthy.com/new-wavers-vs-rockers-segment-from-a-1985-news-report-has-gen-x-reminiscing-and-a-tiny-bit-baffled/",
-   "source": "Upworthy",
+   "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -594,12 +624,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "How prehistoric poop may have changed life on Earth forever",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "A few days of high-fat eating could fuel inflammation for weeks",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
    "source": "ScienceDaily",
@@ -744,18 +768,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "The secret to a longer life may involve less protein, not fewer calories",
    "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
    "source": "ScienceDaily",
@@ -800,12 +812,6 @@
   {
    "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
    "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
