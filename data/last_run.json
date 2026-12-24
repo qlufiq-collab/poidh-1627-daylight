@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T19:17:25+00:00",
+ "checked_at": "2026-12-24T23:00:19+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,33 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 0,
+ "added": 1,
  "rejected_count": 135,
  "rejected": [
+  {
+   "title": "Wildlife researchers discover tigers doing something we previously thought went against their very nature",
+   "url": "https://www.upworthy.com/wildlife-researchers-discover-tigers-doing-something-that-we-previously-thought-went-against-their-very-nature-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Somebody dropped a Cheetos bag in Carlsbad Caverns, and it was ‘world-changing’ for the ecosystem",
+   "url": "https://www.upworthy.com/somebody-dropped-a-cheetos-bag-in-carlsbad-caverns-and-it-was-world-changing-for-the-ecosystem-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Relationship coach reveals 5 rules she and her wife ‘never break’ to still feel like newlyweds",
+   "url": "https://www.upworthy.com/relationship-coach-reveals-5-marriage-rules-to-never-break-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "What trends are accepted now but will be embarrassing in the future? Our readers shared 19 ideas.",
+   "url": "https://www.upworthy.com/future-cringe-19-ideas-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "‘I Want to Become a Farmer’: How One Pune School Is Changing the Way Children See Agriculture",
    "url": "https://thebetterindia.com/farming/pune-school-farming-lessons-nursery-class-8-kisan-diwas-12940449",
@@ -106,24 +130,6 @@
    "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
    "source": "NASA",
    "reason": "horoscope, quiz or daily filler"
-  },
-  {
-   "title": "Ethan Hawke lovingly explains why dogs ‘get life’ more than most humans do",
-   "url": "https://www.upworthy.com/ethan-hawke-lovingly-explains-why-dogs-get-life-more-than-most-humans-do/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Dad and daughter’s Christmas ‘Magic Potty’ has collected 12,468 pounds of food for families",
-   "url": "https://www.upworthy.com/dad-and-daughters-christmas-magic-potty-has-collected-12468-pounds-of-food-for-families/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A 1920s kitchen borrowed a trick from railway dining cars. Every scoop had its own place.",
-   "url": "https://www.upworthy.com/a-1920s-kitchen-borrowed-a-trick-from-railway-dining-cars-every-scoop-had-its-own-place/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -820,12 +826,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
    "source": "ScienceDaily",
    "reason": "listicle or engagement bait"
-  },
-  {
-   "title": "Riding the Blue Wave to Push Progressive Demands Forward",
-   "url": "https://www.yesmagazine.org/issues/2026/12/09/riding-the-blue-wave-to-push-progressive-demands-forward",
-   "source": "YES! Magazine",
-   "reason": "politics"
   }
  ]
 }
