@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T11:10:31+00:00",
+ "checked_at": "2026-12-25T15:00:24+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,14 +14,20 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 1,
- "rejected_count": 135,
+ "added": 3,
+ "rejected_count": 133,
  "rejected": [
   {
    "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
    "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+   "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+   "source": "Good News Network",
+   "reason": "listicle or engagement bait"
   },
   {
    "title": "5 Smart Ways To Reuse Orange & Lemon Peels, Inspired by Gardeners, Founders & DIY Enthusiasts",
@@ -756,18 +762,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "The Grass That Once Kept Indian Homes Cool Is Also Used to Make Beautiful Handicrafts in Bihar",
-   "url": "https://thebetterindia.com/culture/sikki-grass-craft-bihar-khus-vetiver-12915610",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "See the Gujarat Village Where Not a Single Elder Eats Alone, and No One Has to Cook",
-   "url": "https://thebetterindia.com/culture/chandanki-gujarat-village-community-kitchen-elderly-watch-video-12911456",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Good News in History, December 16",
    "url": "https://www.goodnewsnetwork.org/events061216/",
    "source": "Good News Network",
@@ -796,12 +790,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Good News in History, December 15",
-   "url": "https://www.goodnewsnetwork.org/events061215/",
-   "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
