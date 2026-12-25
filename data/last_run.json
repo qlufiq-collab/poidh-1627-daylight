@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T15:00:24+00:00",
+ "checked_at": "2026-12-25T19:00:22+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,27 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 3,
+ "added": 2,
  "rejected_count": 133,
  "rejected": [
+  {
+   "title": "Expert reveals why chatting about the weather exposes more about people than you think",
+   "url": "https://www.upworthy.com/expert-reveals-chatting-about-the-weather-exposes-more-about-people-than-you-think-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Video of a 1949 kitchen design has people drooling over its brilliant features",
+   "url": "https://www.upworthy.com/1949-kitchen-design-video-brilliant-features-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "1989 ‘Donahue’ interview with female cast of ‘Steel Magnolias’ shows how far we’ve come",
+   "url": "https://www.upworthy.com/1989-donahue-interview-with-female-cast-of-steel-magnolias-shows-how-far-weve-come-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
    "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
@@ -36,16 +54,40 @@
    "reason": "listicle or engagement bait"
   },
   {
+   "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "Good News in History, December 25",
    "url": "https://www.goodnewsnetwork.org/events061225/",
    "source": "Good News Network",
    "reason": "horoscope, quiz or daily filler"
   },
   {
+   "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
    "source": "NASA",
    "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Ozempic may become less effective every time you stop and restart it",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A common dietary fat may be fueling chronic itching",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Wildlife researchers discover tigers doing something we previously thought went against their very nature",
@@ -92,24 +134,6 @@
   {
    "title": "17 Great Depression recipes people still cook today during hard times",
    "url": "https://www.upworthy.com/17-great-depression-recipes-people-still-cook-today-during-hard-times-ex1-3/",
-   "source": "Upworthy",
-   "reason": "listicle or engagement bait"
-  },
-  {
-   "title": "Comedian nails the differences in how each generation arrives at someone’s home",
-   "url": "https://www.upworthy.com/how-generations-arrive-at-someones-home-differently-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Grandma offers wake-up call for grandparents who can’t stop buying the grandkids presents",
-   "url": "https://www.upworthy.com/grandma-offers-wake-up-call-for-buying-too-many-gifts-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "12 times people completely misunderstood what an acronym or emoji actually means",
-   "url": "https://www.upworthy.com/12-times-people-completely-misunderstood-what-an-acronym-or-emoji-actually-meant-ex1/",
    "source": "Upworthy",
    "reason": "listicle or engagement bait"
   },
@@ -790,30 +814,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "5 things Stanford scientists say you’re getting wrong about protein",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
-   "source": "ScienceDaily",
-   "reason": "listicle or engagement bait"
   }
  ]
 }
