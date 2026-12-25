@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T09:30:17+00:00",
+ "checked_at": "2026-12-25T11:10:31+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,8 +14,8 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 0,
- "rejected_count": 134,
+ "added": 1,
+ "rejected_count": 135,
  "rejected": [
   {
    "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
@@ -28,6 +28,12 @@
    "url": "https://thebetterindia.com/sustainability/orange-lemon-peel-uses-home-winter-12938362",
    "source": "The Better India",
    "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "Good News in History, December 25",
+   "url": "https://www.goodnewsnetwork.org/events061225/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
