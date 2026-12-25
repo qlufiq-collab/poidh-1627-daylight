@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T01:56:45+00:00",
+ "checked_at": "2026-12-25T05:30:26+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,8 +14,8 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 0,
- "rejected_count": 135,
+ "added": 1,
+ "rejected_count": 134,
  "rejected": [
   {
    "title": "Wildlife researchers discover tigers doing something we previously thought went against their very nature",
@@ -789,12 +789,6 @@
    "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Edible Spoons, Rs 100 Coaching & AI Lessons for Seniors: 12 Indian Startups We Loved in 2026",
-   "url": "https://thebetterindia.com/startup/indian-startups-2026-innovations-social-impact-12911648",
-   "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
