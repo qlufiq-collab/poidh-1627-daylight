@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T05:30:26+00:00",
+ "checked_at": "2026-12-25T09:30:17+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,27 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 1,
+ "added": 0,
  "rejected_count": 134,
  "rejected": [
+  {
+   "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
+   "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "5 Smart Ways To Reuse Orange & Lemon Peels, Inspired by Gardeners, Founders & DIY Enthusiasts",
+   "url": "https://thebetterindia.com/sustainability/orange-lemon-peel-uses-home-winter-12938362",
+   "source": "The Better India",
+   "reason": "listicle or engagement bait"
+  },
+  {
+   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
   {
    "title": "Wildlife researchers discover tigers doing something we previously thought went against their very nature",
    "url": "https://www.upworthy.com/wildlife-researchers-discover-tigers-doing-something-that-we-previously-thought-went-against-their-very-nature-ex1/",
@@ -230,12 +248,6 @@
   {
    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
    "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
@@ -748,18 +760,6 @@
    "url": "https://thebetterindia.com/culture/chandanki-gujarat-village-community-kitchen-elderly-watch-video-12911456",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Want to Start a Business But Have Little Money? 3 Founders Share How They Began",
-   "url": "https://thebetterindia.com/startup/start-a-business-with-no-external-funding-guide-indian-founders-12911891",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "How an Ex-IIT Bombay Researcher’s 26 Paintings Got 200+ Students Talking About Climate Change",
-   "url": "https://thebetterindia.com/sustainability/tanmay-shah-climate-change-art-borrowed-earth-12912199",
-   "source": "The Better India",
-   "reason": "harm in the headline with no sign of progress or rescue"
   },
   {
    "title": "Good News in History, December 16",
