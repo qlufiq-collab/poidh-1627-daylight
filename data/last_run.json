@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T01:52:37+00:00",
+ "checked_at": "2026-12-26T05:30:22+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -17,6 +17,12 @@
  "added": 0,
  "rejected_count": 133,
  "rejected": [
+  {
+   "title": "‘We Still Make It Every Winter’: Sanjeev Kapoor on His Mum’s Sarson Ka Saag & a Family-Favourite Undhiyu Recipe",
+   "url": "https://thebetterindia.com/culture/sanjeev-kapoor-winter-food-memories-gujarati-undhiyu-recipe-12943242",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "Expert reveals why chatting about the weather exposes more about people than you think",
    "url": "https://www.upworthy.com/expert-reveals-chatting-about-the-weather-exposes-more-about-people-than-you-think-ex1/",
@@ -778,12 +784,6 @@
    "url": "https://thebetterindia.com/governance/ncw-marital-rape-report-rti-femat-consultations-supreme-court-12916008",
    "source": "The Better India",
    "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "‘You Need Compassion’: How Narendra Dabholkar Took on Fake Godmen & ‘Miracles’ Without Mocking Anyone’s Faith",
-   "url": "https://thebetterindia.com/health-care/narendra-dabholkar-anti-superstition-law-maharashtra-12915808",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Good News in History, December 16",
