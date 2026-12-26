@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T21:30:24+00:00",
+ "checked_at": "2026-12-26T22:30:33+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,33 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 1,
- "rejected_count": 134,
+ "added": 0,
+ "rejected_count": 135,
  "rejected": [
+  {
+   "title": "Dad shares ‘complaints’ about his toddler’s restaurant business and it’s too adorable",
+   "url": "https://www.upworthy.com/dad-shares-his-toddler-restaurant-complaints-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "20 words that are commonly used incorrectly in the English language",
+   "url": "https://www.upworthy.com/20-words-that-are-commonly-used-incorrectly-in-english-language-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Little girl entered a talent show without telling her mom, and the crowd was here for it",
+   "url": "https://www.upworthy.com/little-girl-surprise-talent-show-funny-video-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Entire graduating class shows up at their kindergarten teacher’s house for a surprise thanks",
+   "url": "https://www.upworthy.com/entire-graduating-class-surprises-kindergarten-teacher-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "From Cleaner Indoor Air to Safer Oil Tanks: 8 Indian Innovations That Made 2026 Better",
    "url": "https://thebetterindia.com/innovation/indian-innovations-2026-real-world-solutions-12943504",
@@ -102,18 +126,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Video of a 1949 kitchen design has people drooling over its brilliant features",
-   "url": "https://www.upworthy.com/1949-kitchen-design-video-brilliant-features-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "1989 ‘Donahue’ interview with female cast of ‘Steel Magnolias’ shows how far we’ve come",
-   "url": "https://www.upworthy.com/1989-donahue-interview-with-female-cast-of-steel-magnolias-shows-how-far-weve-come-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
    "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
    "source": "The Better India",
@@ -159,12 +171,6 @@
    "title": "Ozempic may become less effective every time you stop and restart it",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Wildlife researchers discover tigers doing something we previously thought went against their very nature",
-   "url": "https://www.upworthy.com/wildlife-researchers-discover-tigers-doing-something-that-we-previously-thought-went-against-their-very-nature-ex1/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
