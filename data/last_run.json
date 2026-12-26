@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T14:30:35+00:00",
+ "checked_at": "2026-12-26T17:52:10+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,13 +14,19 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 1,
+ "added": 2,
  "rejected_count": 134,
  "rejected": [
   {
    "title": "From Cleaner Indoor Air to Safer Oil Tanks: 8 Indian Innovations That Made 2026 Better",
    "url": "https://thebetterindia.com/innovation/indian-innovations-2026-real-world-solutions-12943504",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -36,6 +42,12 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
+   "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "Good News in History, December 26",
    "url": "https://www.goodnewsnetwork.org/events061226/",
    "source": "Good News Network",
@@ -46,6 +58,18 @@
    "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
    "source": "NASA",
    "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Arctic sea ice is hiding far more life than scientists expected",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Expert reveals why chatting about the weather exposes more about people than you think",
@@ -110,12 +134,6 @@
   {
    "title": "Ozempic may become less effective every time you stop and restart it",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A common dietary fat may be fueling chronic itching",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
@@ -750,12 +768,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Fluctuating blood pressure may be more dangerous than previously thought",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Your pet may not be the stress reliever you think it is",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
    "source": "ScienceDaily",
@@ -792,20 +804,8 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Good News in History, December 16",
-   "url": "https://www.goodnewsnetwork.org/events061216/",
-   "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
    "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
    "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "The secret to a longer life may involve less protein, not fewer calories",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
