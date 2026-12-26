@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T09:30:20+00:00",
+ "checked_at": "2026-12-26T10:40:22+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,7 +14,7 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 2,
+ "added": 0,
  "rejected_count": 131,
  "rejected": [
   {
