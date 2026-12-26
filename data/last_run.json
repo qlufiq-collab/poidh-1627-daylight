@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T17:52:10+00:00",
+ "checked_at": "2026-12-26T21:30:24+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,13 +14,37 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 2,
+ "added": 1,
  "rejected_count": 134,
  "rejected": [
   {
    "title": "From Cleaner Indoor Air to Safer Oil Tanks: 8 Indian Innovations That Made 2026 Better",
    "url": "https://thebetterindia.com/innovation/indian-innovations-2026-real-world-solutions-12943504",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Why didn’t people smile in old-timey photographs? Smiling meant something different back then.",
+   "url": "https://www.upworthy.com/why-didnt-people-smile-in-old-timey-photographs-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Photographer doesn’t force young girls to smile in photos and the results are powerful",
+   "url": "https://www.upworthy.com/photographer-doesnt-force-young-girls-to-smile-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Former Secret Service agent reveals ‘spy trick’ for getting someone to do exactly what you want",
+   "url": "https://www.upworthy.com/former-secret-service-agent-reveals-spy-trick-for-getting-someone-to-do-exactly-what-you-want-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Four guys write a letter asking to walk their new neighbor’s dog. The dog writes back.",
+   "url": "https://www.upworthy.com/four-guys-write-letter-to-neighbors-dog-and-the-dog-writes-back-ex1/",
+   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -144,24 +168,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Somebody dropped a Cheetos bag in Carlsbad Caverns, and it was ‘world-changing’ for the ecosystem",
-   "url": "https://www.upworthy.com/somebody-dropped-a-cheetos-bag-in-carlsbad-caverns-and-it-was-world-changing-for-the-ecosystem-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Relationship coach reveals 5 rules she and her wife ‘never break’ to still feel like newlyweds",
-   "url": "https://www.upworthy.com/relationship-coach-reveals-5-marriage-rules-to-never-break-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "What trends are accepted now but will be embarrassing in the future? Our readers shared 19 ideas.",
-   "url": "https://www.upworthy.com/future-cringe-19-ideas-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "‘I Want to Become a Farmer’: How One Pune School Is Changing the Way Children See Agriculture",
    "url": "https://thebetterindia.com/farming/pune-school-farming-lessons-nursery-class-8-kisan-diwas-12940449",
    "source": "The Better India",
@@ -171,12 +177,6 @@
    "title": "From Daily Wages to Stable Incomes: How One Foundation Is Changing the Lives of 1.5 Lakh Sanitation Workers",
    "url": "https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824",
    "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Mom took her teenage son to the ER, and the doctor seriously doubted their relationship",
-   "url": "https://www.upworthy.com/er-doctor-surprised-by-young-mom-of-teenage-son-ex1/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
