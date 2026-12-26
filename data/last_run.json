@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T05:30:22+00:00",
+ "checked_at": "2026-12-26T09:30:20+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,14 +14,20 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 0,
- "rejected_count": 133,
+ "added": 2,
+ "rejected_count": 131,
  "rejected": [
   {
    "title": "‘We Still Make It Every Winter’: Sanjeev Kapoor on His Mum’s Sarson Ka Saag & a Family-Favourite Undhiyu Recipe",
    "url": "https://thebetterindia.com/culture/sanjeev-kapoor-winter-food-memories-gujarati-undhiyu-recipe-12943242",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "Expert reveals why chatting about the weather exposes more about people than you think",
@@ -136,12 +142,6 @@
    "url": "https://www.upworthy.com/er-doctor-surprised-by-young-mom-of-teenage-son-ex1/",
    "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "17 Great Depression recipes people still cook today during hard times",
-   "url": "https://www.upworthy.com/17-great-depression-recipes-people-still-cook-today-during-hard-times-ex1-3/",
-   "source": "Upworthy",
-   "reason": "listicle or engagement bait"
   },
   {
    "title": "Did Gajar Ka Halwa Come From Persia? Tracing the History of This Winter Dessert",
@@ -284,12 +284,6 @@
   {
    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
    "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
@@ -778,12 +772,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "They Kept Asking Questions for 18 Months. What They Found Could Change India's Marital Rape Debate",
-   "url": "https://thebetterindia.com/governance/ncw-marital-rape-report-rti-femat-consultations-supreme-court-12916008",
-   "source": "The Better India",
-   "reason": "harm in the headline with no sign of progress or rescue"
   },
   {
    "title": "Good News in History, December 16",
