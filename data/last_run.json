@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T10:40:22+00:00",
+ "checked_at": "2026-12-26T14:30:35+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,14 +14,32 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 0,
- "rejected_count": 131,
+ "added": 1,
+ "rejected_count": 134,
  "rejected": [
+  {
+   "title": "From Cleaner Indoor Air to Safer Oil Tanks: 8 Indian Innovations That Made 2026 Better",
+   "url": "https://thebetterindia.com/innovation/indian-innovations-2026-real-world-solutions-12943504",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+   "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
   {
    "title": "‘We Still Make It Every Winter’: Sanjeev Kapoor on His Mum’s Sarson Ka Saag & a Family-Favourite Undhiyu Recipe",
    "url": "https://thebetterindia.com/culture/sanjeev-kapoor-winter-food-memories-gujarati-undhiyu-recipe-12943242",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 26",
+   "url": "https://www.goodnewsnetwork.org/events061226/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
