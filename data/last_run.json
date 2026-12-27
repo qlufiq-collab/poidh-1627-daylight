@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T06:41:46+00:00",
+ "checked_at": "2026-12-27T14:03:58+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,7 +14,7 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 1,
+ "added": 2,
  "rejected_count": 134,
  "rejected": [
   {
@@ -22,6 +22,12 @@
    "url": "https://thebetterindia.com/culture/tiruppur-weaver-karappan-one-leg-handloom-12940046",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 27",
+   "url": "https://www.goodnewsnetwork.org/events061227/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
@@ -754,12 +760,6 @@
    "url": "https://thebetterindia.com/governance/ambika-raina-architect-switzerland-upsc-air-164-12917652",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Introducing Breathe Easy, India: Solutions for Cleaner Air, All in One Place",
-   "url": "https://thebetterindia.com/changemakers/breathe-easy-india-aqi-air-pollution-solutions-12918038",
-   "source": "The Better India",
-   "reason": "reading list, series teaser or gift guide"
   },
   {
    "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
