@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T02:30:38+00:00",
+ "checked_at": "2026-12-27T06:30:23+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -17,6 +17,18 @@
  "added": 0,
  "rejected_count": 135,
  "rejected": [
+  {
+   "title": "When Chikungunya Made Weaving Painful, This TN Weaver Built a Loom You Can Operate With Just One Leg",
+   "url": "https://thebetterindia.com/culture/tiruppur-weaver-karappan-one-leg-handloom-12940046",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
   {
    "title": "Dad shares ‘complaints’ about his toddler’s restaurant business and it’s too adorable",
    "url": "https://www.upworthy.com/dad-shares-his-toddler-restaurant-complaints-ex1/",
@@ -321,12 +333,6 @@
    "title": "Adventurous Gingerbread Man Escapes From Missouri Kindergarten Class to Travel the World",
    "url": "https://nicenews.com/humanity/kindergarten-gingerbread-man-travels-world/",
    "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -764,12 +770,6 @@
   {
    "title": "‘Designing Vaccines Takes Time’: The 1947 Discovery of Zika and India’s Race Towards a Vaccine",
    "url": "https://thebetterindia.com/health-care/india-first-zika-vaccine-phase-1-human-trials-12914455",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "No Architecture Degree, No Cement: This Couple Spent 3 Years Building a Traditional Homestay in Himachal",
-   "url": "https://thebetterindia.com/web-stories/sustainability/himachal-sainj-valley-kath-kuni-homestay-12916150",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
   },
