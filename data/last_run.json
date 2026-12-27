@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T06:30:23+00:00",
+ "checked_at": "2026-12-27T06:41:46+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,8 +14,8 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 0,
- "rejected_count": 135,
+ "added": 1,
+ "rejected_count": 134,
  "rejected": [
   {
    "title": "When Chikungunya Made Weaving Painful, This TN Weaver Built a Loom You Can Operate With Just One Leg",
@@ -766,12 +766,6 @@
    "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
    "source": "Good News Network",
    "reason": "politics"
-  },
-  {
-   "title": "‘Designing Vaccines Takes Time’: The 1947 Discovery of Zika and India’s Race Towards a Vaccine",
-   "url": "https://thebetterindia.com/health-care/india-first-zika-vaccine-phase-1-human-trials-12914455",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Your pet may not be the stress reliever you think it is",
