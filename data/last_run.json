@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T14:03:58+00:00",
+ "checked_at": "2026-12-27T20:14:04+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,21 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 2,
- "rejected_count": 134,
+ "added": 3,
+ "rejected_count": 133,
  "rejected": [
+  {
+   "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "The mummy’s curse may be real, but it’s not supernatural",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "When Chikungunya Made Weaving Painful, This TN Weaver Built a Loom You Can Operate With Just One Leg",
    "url": "https://thebetterindia.com/culture/tiruppur-weaver-karappan-one-leg-handloom-12940046",
@@ -57,6 +69,18 @@
    "title": "Entire graduating class shows up at their kindergarten teacher’s house for a surprise thanks",
    "url": "https://www.upworthy.com/entire-graduating-class-surprises-kindergarten-teacher-ex1/",
    "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Blocking just one protein supercharges the immune system against cancer",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Autism’s many genetic causes may share a surprising biological connection",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -624,18 +648,6 @@
    "reason": "harm in the headline with no sign of progress or rescue"
   },
   {
-   "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A 72-year-old invention could unlock more powerful quantum computers",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Mars may still be capable of supporting life today, scientists say",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
    "source": "ScienceDaily",
@@ -720,12 +732,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Engineers create revolutionary new sound technology that could transform music",
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
    "source": "ScienceDaily",
@@ -760,12 +766,6 @@
    "url": "https://thebetterindia.com/governance/ambika-raina-architect-switzerland-upsc-air-164-12917652",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
-   "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
-   "source": "Good News Network",
-   "reason": "politics"
   },
   {
    "title": "Your pet may not be the stress reliever you think it is",
@@ -813,12 +813,6 @@
    "title": "New Euro Banknotes Will Be an Ode to the Continent’s Birds — See the Cash Makeover",
    "url": "https://nicenews.com/environment/new-euro-banknotes-birds/",
    "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
-   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   }
  ]
