@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T01:45:40+00:00",
+ "checked_at": "2026-12-28T12:34:37+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,39 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 6,
- "rejected_count": 131,
+ "added": 3,
+ "rejected_count": 130,
  "rejected": [
+  {
+   "title": "Is This Snowfall Good News for Kashmir’s Farmers?",
+   "url": "https://thebetterindia.com/farming/kashmir-snowfall-farmers-crops-12956351",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "This Pavilion Made From 10,000 Waste Phone Screens Has a Message Every Parent Needs to Hear",
+   "url": "https://thebetterindia.com/culture/udan-khatola-discarded-phone-screens-childhood-doomscrolling-12940217",
+   "source": "The Better India",
+   "reason": "the summary is mostly about harm"
+  },
+  {
+   "title": "Good News in History, December 28",
+   "url": "https://www.goodnewsnetwork.org/events061228/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Counting Down to 2027: Four",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
    "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
@@ -312,12 +342,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Christmas in Low Earth Orbit",
-   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
    "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
    "source": "ScienceDaily",
@@ -352,12 +376,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-   "source": "NASA",
-   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "Adventurous Gingerbread Man Escapes From Missouri Kindergarten Class to Travel the World",
@@ -684,27 +702,9 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "In Assam’s Karbi Hills, Ginger Has Its Own 2-Day Festival & Even Features in a Love Song",
-   "url": "https://thebetterindia.com/food/assam-karbi-anglong-ginger-hanso-festival-12920558",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "The Haldi You Add to Your Dal Every Day Has Other Uses Too: 5 Ways To Try It This Winter",
-   "url": "https://thebetterindia.com/web-stories/food/turmeric-winter-uses-haldi-recipes-12918778",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Scientists reveal the hidden cost of losing weight too quickly",
    "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "An 85-YO Artist’s Mission to Bring Culture and Creativity Back to Children’s Playtime",
-   "url": "https://thebetterindia.com/senior-citizens/nagpur-senior-citizen-artist-thakki-traditional-indian-dolls-12919523",
-   "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -748,12 +748,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
    "source": "ScienceDaily",
    "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "The Architect Who Turned Down a Swiss Job & Used Mock Tests to Crack UPSC With AIR 164",
-   "url": "https://thebetterindia.com/governance/ambika-raina-architect-switzerland-upsc-air-164-12917652",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Your pet may not be the stress reliever you think it is",
