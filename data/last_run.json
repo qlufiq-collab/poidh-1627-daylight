@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T20:14:04+00:00",
+ "checked_at": "2026-12-28T01:45:40+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,8 +14,8 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 3,
- "rejected_count": 133,
+ "added": 6,
+ "rejected_count": 131,
  "rejected": [
   {
    "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
@@ -528,12 +528,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Host gifts, decoded: gifts to bring and gifts to ditch this season",
-   "url": "https://www.optimistdaily.com/2026/12/host-gifts-decoded-gifts-to-bring-and-gifts-to-ditch-this-season/",
-   "source": "The Optimist Daily",
-   "reason": "reading list, series teaser or gift guide"
-  },
-  {
    "title": "Adventurer Will Kayak 300 Miles Across World’s Most Perilous Ocean Crossings to Fundraise for Dementia Research",
    "url": "https://nicenews.com/sports/adventurer-louis-alexander-kayak-seven-crossings-dementia-research/",
    "source": "Nice News",
@@ -688,12 +682,6 @@
    "url": "https://thebetterindia.com/culture/rafoogari-invisible-darning-india-saree-repair-artisans-12911958",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Podcast Transcript December 18th, 2026— Free birth care, safer social feeds and fewer oil imports: our last roundup of 2026",
-   "url": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-18th-2026-free-birth-care-safer-social-feeds-and-fewer-oil-imports-our-last-roundup-of-2026/",
-   "source": "The Optimist Daily",
-   "reason": "promotion, podcast or newsletter"
   },
   {
    "title": "In Assam’s Karbi Hills, Ginger Has Its Own 2-Day Festival & Even Features in a Love Song",
