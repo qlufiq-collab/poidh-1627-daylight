@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T17:36:37+00:00",
+ "checked_at": "2026-12-29T23:57:49+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,51 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 3,
- "rejected_count": 129,
+ "added": 6,
+ "rejected_count": 127,
  "rejected": [
+  {
+   "title": "X-ray analysis of ‘Mona Lisa’ reveals the hidden layers of Leonardo da Vinci’s artistic genius",
+   "url": "https://www.upworthy.com/x-ray-analysis-of-mona-lisa-reveals-the-hidden-layers-of-leonardo-da-vincis-artistic-genius/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Apple’s first American Siri found out who she was the same way the rest of us did",
+   "url": "https://www.upworthy.com/apples-first-american-siri-found-out-who-she-was-the-same-way-the-rest-of-us-did/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Dog trainer reveals the simple word you should say when your pup does something right",
+   "url": "https://www.upworthy.com/dog-trainer-reveals-the-simple-word-you-should-say-when-your-pup-does-something-right/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Woman comes up with creative hack to combat dangerous (and obnoxious) LED car headlights",
+   "url": "https://www.upworthy.com/woman-comes-up-with-creative-hack-to-combat-dangerous-and-obnoxious-led-car-headlights/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "The Evil Queen never said ‘Mirror, mirror’ in Disney’s ‘Snow White.’ Here’s why you remember it.",
+   "url": "https://www.upworthy.com/the-evil-queen-never-said-mirror-mirror-in-disneys-snow-white-heres-why-you-remember-it/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Long-Abandoned Mines May Finally Get Cleaned Up Under New EPA Program",
+   "url": "https://www.yesmagazine.org/environmental-justice/2026/12/29/long-abandoned-mines-may-finally-get-cleaned-up-under-new-epa-program",
+   "source": "YES! Magazine",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "For 5000+ Children in Jharkhand, Bihar & Odisha, Going to the Anganwadi Is Now the Best Part of Their Day",
    "url": "https://thebetterindia.com/changemakers/anganwadi-education-rural-india-nayi-disha-12939955",
@@ -50,18 +92,6 @@
   {
    "title": "A guy planted two potatoes in an Amazon shipping box to prove a point. Mission accomplished.",
    "url": "https://www.upworthy.com/guy-plants-two-potatoes-in-amazon-box-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A fun personality test determines ‘how you love’ based on your animal archetype",
-   "url": "https://www.upworthy.com/fun-personality-test-determines-how-you-love-as-different-animals-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "’90s pop culture ‘conspiracies’ that turned out to be mostly true",
-   "url": "https://www.upworthy.com/90s-pop-culture-conspiracies-that-turned-out-to-be-mostly-true/",
    "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
@@ -159,24 +189,6 @@
    "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
    "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Psychiatrist shares the two sentences that parents should use when raising ‘mentally strong’ kids",
-   "url": "https://www.upworthy.com/psychiatrist-shares-two-sentences-parents-should-use-when-raising-mentally-strong-kids-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "8th grader’s award-winning experiment finally reveals if a dog’s mouth is cleaner than a human’s",
-   "url": "https://www.upworthy.com/dog-tongue-versus-human-tongue-which-is-cleaner-experiment-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "The ‘Buy Nothing Rebellion’ is growing as more people opt out of modern consumerism",
-   "url": "https://www.upworthy.com/the-buy-nothing-rebellion-is-growing-ex1/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -327,12 +339,6 @@
    "title": "Good News in History, December 26",
    "url": "https://www.goodnewsnetwork.org/events061226/",
    "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
-   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-   "source": "NASA",
    "reason": "horoscope, quiz or daily filler"
   },
   {
@@ -528,12 +534,6 @@
    "reason": "listicle or engagement bait"
   },
   {
-   "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "A bizarre contagious cancer is spreading from fish to fish",
    "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
    "source": "ScienceDaily",
@@ -690,12 +690,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Good News in History, December 20",
-   "url": "https://www.goodnewsnetwork.org/events061220/",
-   "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
    "title": "Scientists discover a hidden weakness in “forever chemicals”",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
    "source": "ScienceDaily",
@@ -742,12 +736,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
    "source": "ScienceDaily",
    "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "Scientists reveal the hidden cost of losing weight too quickly",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Engineers create revolutionary new sound technology that could transform music",
