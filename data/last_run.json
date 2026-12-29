@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T07:46:54+00:00",
+ "checked_at": "2026-12-29T17:36:37+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,13 +14,79 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 5,
- "rejected_count": 130,
+ "added": 3,
+ "rejected_count": 129,
  "rejected": [
+  {
+   "title": "For 5000+ Children in Jharkhand, Bihar & Odisha, Going to the Anganwadi Is Now the Best Part of Their Day",
+   "url": "https://thebetterindia.com/changemakers/anganwadi-education-rural-india-nayi-disha-12939955",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "CNBC anchor asked Warren Buffett about his will on TV. She had no idea she was in it.",
+   "url": "https://www.upworthy.com/pn-becky-quick-warren-buffett-will/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Stevie Wonder demanded 2 changes before allowing Coolio to turn ‘Pastime Paradise’ into his biggest hit",
+   "url": "https://www.upworthy.com/stevie-wonder-demanded-2-changes-before-allowing-coolio-to-turn-pastime-paradise-into-his-biggest-hit/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "11 years later, psychologist says this scene from ‘Inside Out’ is still a great example of supporting someone in emotional crisis",
+   "url": "https://www.upworthy.com/11-years-later-psychologist-says-this-scene-from-inside-out-is-still-a-great-example-of-supporting-someone-in-emotional-crisis/",
+   "source": "Upworthy",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "A dress made from a parachute carries two family stories. The Smithsonian kept them both.",
+   "url": "https://www.upworthy.com/a-dress-made-from-a-parachute-carries-two-family-stories-the-smithsonian-kept-them-both/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A guy planted two potatoes in an Amazon shipping box to prove a point. Mission accomplished.",
+   "url": "https://www.upworthy.com/guy-plants-two-potatoes-in-amazon-box-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A fun personality test determines ‘how you love’ based on your animal archetype",
+   "url": "https://www.upworthy.com/fun-personality-test-determines-how-you-love-as-different-animals-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "’90s pop culture ‘conspiracies’ that turned out to be mostly true",
+   "url": "https://www.upworthy.com/90s-pop-culture-conspiracies-that-turned-out-to-be-mostly-true/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A Sky of Orange, Pink and Purple: Discover Mussoorie’s Rare Winterline",
+   "url": "https://thebetterindia.com/culture/winterline-phenomenon-sunsets-travel-mussoorie-india-12959625",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "How One Story About a Crumbling School Opened Doors to Turn 1000 More Schools Into Spaces Kids Love",
    "url": "https://thebetterindia.com/impact/zero-gravity-school-transformation-the-better-india-impact-12956248",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -30,9 +96,33 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
+   "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "Ex-Banker Turns 172 Barren Acres Into a Science Classroom Full of Birds, Butterflies & Forest Walks",
    "url": "https://thebetterindia.com/sustainability/agastya-foundation-kuppam-barren-land-forest-science-campus-12956951",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 29",
+   "url": "https://www.goodnewsnetwork.org/events061229/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -45,6 +135,30 @@
    "title": "Counting Down to 2027: Three",
    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
    "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+   "source": "ScienceDaily",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -66,45 +180,9 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Man’s inability to control himself over his new kitten’s cuteness is beyond relatable",
-   "url": "https://www.upworthy.com/man-cant-control-himself-over-his-new-kitten-cuteness-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
    "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Tech expert shares the one message that actually convinces teens to reconsider their screen time",
-   "url": "https://www.upworthy.com/tech-expert-shares-the-one-message-that-convinces-teens-to-reconsider-screen-time-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Dad shares the unique 7-point checklist his kids must finish before they get screen time",
-   "url": "https://www.upworthy.com/dads-shares-screen-time-for-kids-7-point-check-list-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "His boat broke down on the way to Polynesia. He stayed on the island for 32 years.",
-   "url": "https://www.upworthy.com/pn-mauro-morandi-lived-alone-budelli-island-32-years-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "The Bee Gees perform ‘How Deep Is Your Love’ live and a capella in resurfaced 1998 clip",
-   "url": "https://www.upworthy.com/bee-gees-a-capella-how-deep-is-your-love-1998-clip-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Mom realizes she’s been using the ‘heavy’ setting on her washer wrong for years, and fellow moms are shook",
-   "url": "https://www.upworthy.com/mom-realizes-she-has-been-using-the-heavy-setting-on-washer-wrong-for-years-and-fellow-moms-are-shook-ex1/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -264,12 +342,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
    "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
    "source": "The Better India",
@@ -294,12 +366,6 @@
    "reason": "duplicate of a story already shown"
   },
   {
-   "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Good News in History, December 25",
    "url": "https://www.goodnewsnetwork.org/events061225/",
    "source": "Good News Network",
@@ -310,12 +376,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-   "source": "NASA",
-   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "Ozempic may become less effective every time you stop and restart it",
@@ -570,12 +630,6 @@
    "reason": "horoscope, quiz or daily filler"
   },
   {
-   "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
    "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
    "source": "ScienceDaily",
@@ -630,21 +684,9 @@
    "reason": "harm in the headline with no sign of progress or rescue"
   },
   {
-   "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "'From My Oma to My Daughter': How One Goa Mum Keeps a 19th Century Christmas Tradition Alive",
-   "url": "https://thebetterindia.com/culture/advent-calendar-history-christmas-tradition-germany-goa-home-12916227",
-   "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -678,27 +720,9 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-   "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
-   "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
    "title": "Why do some people develop an irregular heartbeat 40 years too early?",
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005702.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A 450-Million-Year-Old Species, a Coastal Odisha Village & the Women Who Refuse To Let It Disappear",
-   "url": "https://thebetterindia.com/wildlife/dublagadi-women-save-horseshoe-crab-odisha-ghost-nets-12922604",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
-   "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
-   "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -706,12 +730,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
    "source": "ScienceDaily",
    "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "Good News in History, December 19",
-   "url": "https://www.goodnewsnetwork.org/events061219/",
-   "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "India Is Building One of the World’s Biggest Museums: “It’s About People and Rituals”",
@@ -732,12 +750,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "AI could spot early signs of Alzheimer’s in under a minute",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Engineers create revolutionary new sound technology that could transform music",
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
    "source": "ScienceDaily",
@@ -747,12 +759,6 @@
    "title": "See Mesmerizing Pictures of the Northern Lights Captured for Annual Contest",
    "url": "https://nicenews.com/environment/northern-lights-photographer-2026-winners/",
    "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Your pet may not be the stress reliever you think it is",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
-   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -776,18 +782,6 @@
   {
    "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
