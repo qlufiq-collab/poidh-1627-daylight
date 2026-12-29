@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T23:04:12+00:00",
+ "checked_at": "2026-12-29T07:46:54+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,39 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 12,
+ "added": 5,
  "rejected_count": 130,
  "rejected": [
+  {
+   "title": "How One Story About a Crumbling School Opened Doors to Turn 1000 More Schools Into Spaces Kids Love",
+   "url": "https://thebetterindia.com/impact/zero-gravity-school-transformation-the-better-india-impact-12956248",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "With Limited Savings & No Jobs, This Couple Set Off on an 80-Day Bike Trip Around India",
+   "url": "https://thebetterindia.com/web-stories/changemakers/maharashtra-couple-india-border-motorcycle-journey-12956747",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Ex-Banker Turns 172 Barren Acres Into a Science Classroom Full of Birds, Butterflies & Forest Walks",
+   "url": "https://thebetterindia.com/sustainability/agastya-foundation-kuppam-barren-land-forest-science-campus-12956951",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Counting Down to 2027: Three",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "Psychiatrist shares the two sentences that parents should use when raising ‘mentally strong’ kids",
    "url": "https://www.upworthy.com/psychiatrist-shares-two-sentences-parents-should-use-when-raising-mentally-strong-kids-ex1/",
@@ -324,12 +354,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Good News in History, December 24",
    "url": "https://www.goodnewsnetwork.org/events061224/",
    "source": "Good News Network",
@@ -346,12 +370,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-   "source": "NASA",
-   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -690,12 +708,6 @@
    "reason": "harm in the headline with no sign of progress or rescue"
   },
   {
-   "title": "This Plant With Bright Red Christmas Leaves Can Live for Years: How to Grow & Care for It at Home",
-   "url": "https://thebetterindia.com/gardening/poinsettia-care-christmas-plant-growing-guide-12922615",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Good News in History, December 19",
    "url": "https://www.goodnewsnetwork.org/events061219/",
    "source": "Good News Network",
@@ -712,18 +724,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
    "source": "ScienceDaily",
    "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "These Christmas Decorations Are Made From Dal Lake's Weeds. Meet the Kashmiri Woman Behind Them",
-   "url": "https://thebetterindia.com/changemakers/kashmiri-woman-dal-lake-weeds-christmas-decor-grass-mache-12921511",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Rafoogari: The Indian Art of Repairing Torn Sarees So Seamlessly, You Can Barely See the Stitch",
-   "url": "https://thebetterindia.com/culture/rafoogari-invisible-darning-india-saree-repair-artisans-12911958",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Scientists reveal the hidden cost of losing weight too quickly",
