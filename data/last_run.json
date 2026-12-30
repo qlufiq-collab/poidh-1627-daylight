@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T07:25:44+00:00",
+ "checked_at": "2026-12-30T17:21:30+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,33 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 6,
- "rejected_count": 128,
+ "added": 7,
+ "rejected_count": 125,
  "rejected": [
+  {
+   "title": "Ladakh Photographer Captured an Unlikely Friendship Between Two Wild Species",
+   "url": "https://thebetterindia.com/wildlife/himalayan-brown-bear-dogs-ladakh-karamjeet-singh-12965215",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "How to Grow Anjeer at Home in Pots & Gardens",
+   "url": "https://thebetterindia.com/gardening/how-to-grow-figs-at-home-ajneer-backyard-terrace-12964312",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Forest-Fresh Greens, Wild Mushroom Curries & Millet Rotis: A Food Lover’s Guide to Jharkhand",
+   "url": "https://thebetterindia.com/food/jharkhand-indigenous-foods-koinaar-mandua-rugra-12964850",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Snowy Chicago",
+   "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
    "url": "https://thebetterindia.com/gardening/grow-winter-vegetables-at-home-container-gardening-tips-abhinav-yadav-instagram-12960579",
@@ -24,9 +48,45 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
+   "title": "Life on Mars could be hiding just millimeters beneath the surface",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "Buying a Saree? Weavers Share 6 Simple Checks to Tell a Handloom From a Powerloom Copy",
    "url": "https://thebetterindia.com/culture/how-to-identify-handloom-saree-vs-powerloom-keyphrase-how-to-identify-handloom-saree-12940279",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 30",
+   "url": "https://www.goodnewsnetwork.org/events061230/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "How low should your blood pressure go? Researchers make the case for going lower",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -270,12 +330,6 @@
    "reason": "horoscope, quiz or daily filler"
   },
   {
-   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-   "source": "NASA",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
    "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
    "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
    "source": "ScienceDaily",
@@ -352,12 +406,6 @@
    "url": "https://www.goodnewsnetwork.org/events061226/",
    "source": "Good News Network",
    "reason": "horoscope, quiz or daily filler"
-  },
-  {
-   "title": "Arctic sea ice is hiding far more life than scientists expected",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
@@ -612,34 +660,10 @@
    "reason": "listicle or engagement bait"
   },
   {
-   "title": "Why Do Fresh Winter Peas Taste Sweeter? The Science Behind Every Little Pod",
-   "url": "https://thebetterindia.com/farming/why-green-peas-taste-sweeter-in-winter-12932519",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Before Refrigerators, Kashmir Had Hokh Syun. The Sun-Dried Vegetables That Prepared Families for Winter",
-   "url": "https://thebetterindia.com/culture/kashmir-hokh-syun-sun-dried-vegetables-winter-food-security-12932055",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "5 Fascinating Ways Himalayan Families Used Nature & Clever Home Design To Stay Warm in Winter",
-   "url": "https://thebetterindia.com/sustainability/traditional-himalayan-homes-winter-design-12922888",
-   "source": "The Better India",
-   "reason": "listicle or engagement bait"
-  },
-  {
    "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Good News in History, December 21",
-   "url": "https://www.goodnewsnetwork.org/events061221/",
-   "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
@@ -678,12 +702,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
-   "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
-   "source": "Good News Network",
-   "reason": "promotion, podcast or newsletter"
-  },
-  {
    "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
    "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
    "source": "ScienceDaily",
@@ -720,12 +738,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Why do some people develop an irregular heartbeat 40 years too early?",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005702.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "AI can predict your risk of death from just one photo of your face",
    "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
    "source": "ScienceDaily",
@@ -738,39 +750,9 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-   "source": "ScienceDaily",
-   "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "Engineers create revolutionary new sound technology that could transform music",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "See Mesmerizing Pictures of the Northern Lights Captured for Annual Contest",
    "url": "https://nicenews.com/environment/northern-lights-photographer-2026-winners/",
    "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
