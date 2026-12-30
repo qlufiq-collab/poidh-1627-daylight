@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T23:57:49+00:00",
+ "checked_at": "2026-12-30T07:25:44+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -15,8 +15,62 @@
  },
  "candidates": 370,
  "added": 6,
- "rejected_count": 127,
+ "rejected_count": 128,
  "rejected": [
+  {
+   "title": "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
+   "url": "https://thebetterindia.com/gardening/grow-winter-vegetables-at-home-container-gardening-tips-abhinav-yadav-instagram-12960579",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Buying a Saree? Weavers Share 6 Simple Checks to Tell a Handloom From a Powerloom Copy",
+   "url": "https://thebetterindia.com/culture/how-to-identify-handloom-saree-vs-powerloom-keyphrase-how-to-identify-handloom-saree-12940279",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Counting Down to 2027: Two",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Turns out dogs love ‘baby talk’ after all and we’ve got science to prove it",
+   "url": "https://www.upworthy.com/turns-out-dogs-love-baby-talk-after-all-and-weve-got-science-to-prove-it/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Mary Tyler Moore’s ‘brazen’ housewife fashion on ‘The Dick Van Dyke Show’ challenged ’60s norms",
+   "url": "https://www.upworthy.com/mary-tyler-moores-brazen-housewife-fashion-on-the-dick-van-dyke-show-challenged-60s-norms/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Harvard conflict experts share the ‘Third Story’ technique for stopping an argument before it happens",
+   "url": "https://www.upworthy.com/harvard-conflict-experts-share-the-third-story-technique-for-stopping-an-argument-before-it-happens/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "In 1967, Neil Diamond wrote a broken-heart ballad. 14 years later, a reggae cover shot it to No. 1.",
+   "url": "https://www.upworthy.com/in-1967-neil-diamond-wrote-a-broken-heart-ballad-14-years-later-a-reggae-cover-shot-it-to-no-1/",
+   "source": "Upworthy",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "A Coke commercial became a hit twice. Listen for the word that disappeared on the radio.",
+   "url": "https://www.upworthy.com/a-coke-commercial-became-a-hit-twice-listen-for-the-word-that-disappeared-on-the-radio/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "X-ray analysis of ‘Mona Lisa’ reveals the hidden layers of Leonardo da Vinci’s artistic genius",
    "url": "https://www.upworthy.com/x-ray-analysis-of-mona-lisa-reveals-the-hidden-layers-of-leonardo-da-vincis-artistic-genius/",
@@ -63,36 +117,6 @@
    "title": "For 5000+ Children in Jharkhand, Bihar & Odisha, Going to the Anganwadi Is Now the Best Part of Their Day",
    "url": "https://thebetterindia.com/changemakers/anganwadi-education-rural-india-nayi-disha-12939955",
    "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "CNBC anchor asked Warren Buffett about his will on TV. She had no idea she was in it.",
-   "url": "https://www.upworthy.com/pn-becky-quick-warren-buffett-will/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Stevie Wonder demanded 2 changes before allowing Coolio to turn ‘Pastime Paradise’ into his biggest hit",
-   "url": "https://www.upworthy.com/stevie-wonder-demanded-2-changes-before-allowing-coolio-to-turn-pastime-paradise-into-his-biggest-hit/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "11 years later, psychologist says this scene from ‘Inside Out’ is still a great example of supporting someone in emotional crisis",
-   "url": "https://www.upworthy.com/11-years-later-psychologist-says-this-scene-from-inside-out-is-still-a-great-example-of-supporting-someone-in-emotional-crisis/",
-   "source": "Upworthy",
-   "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "A dress made from a parachute carries two family stories. The Smithsonian kept them both.",
-   "url": "https://www.upworthy.com/a-dress-made-from-a-parachute-carries-two-family-stories-the-smithsonian-kept-them-both/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A guy planted two potatoes in an Amazon shipping box to prove a point. Mission accomplished.",
-   "url": "https://www.upworthy.com/guy-plants-two-potatoes-in-amazon-box-ex1/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -252,12 +276,6 @@
    "reason": "horoscope, quiz or daily filler"
   },
   {
-   "title": "Counting Down to 2027: Four",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
    "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
    "source": "ScienceDaily",
@@ -285,12 +303,6 @@
    "title": "Good News in History, December 27",
    "url": "https://www.goodnewsnetwork.org/events061227/",
    "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
-   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-   "source": "NASA",
    "reason": "horoscope, quiz or daily filler"
   },
   {
@@ -670,12 +682,6 @@
    "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
    "source": "Good News Network",
    "reason": "promotion, podcast or newsletter"
-  },
-  {
-   "title": "From 2 Asian Para Games Golds to a Netflix Debut at 75: 11 Women Who Made India Proud in 2026",
-   "url": "https://thebetterindia.com/changemakers/inspiring-indian-women-2026-12922971",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
