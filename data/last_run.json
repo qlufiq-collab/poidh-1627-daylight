@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T07:29:28+00:00",
+ "checked_at": "2026-12-31T17:34:33+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,39 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 0,
- "rejected_count": 121,
+ "added": 6,
+ "rejected_count": 125,
  "rejected": [
+  {
+   "title": "This Himachal Dad’s Chat With His Son About Women’s Clothes Is the Talk Every Boy Needs",
+   "url": "https://thebetterindia.com/parenting/dad-son-discussion-about-women-awkward-questions-from-parents-content-creator-anuj-paul-12968490",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "15 Nature Experiences Across 5 Cities to Make Your First Weekend of 2027 Special",
+   "url": "https://thebetterindia.com/conservation/nature/new-year-2027-nature-experiences-india-12970374",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "How Bar-Headed Geese Fly Over the Himalayas With So Little Oxygen",
+   "url": "https://thebetterindia.com/wildlife/bar-headed-goose-himalayan-migration-india-12967631",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "He’s 100 & Still Practising Law: Meet the Guinness World Record Holder With a Rare Honour",
    "url": "https://thebetterindia.com/senior-citizens/pbalasubramanian-menon-100-year-old-lawyer-guinness-record-12965106",
@@ -24,9 +54,27 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
+   "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
    "url": "https://thebetterindia.com/culture/kutch-soof-embroidery-laxmi-puwar-women-artisan-business-12965025",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, December 31",
+   "url": "https://www.goodnewsnetwork.org/events061231/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -40,6 +88,42 @@
    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
    "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
+   "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
+   "source": "The Optimist Daily",
+   "reason": "politics"
+  },
+  {
+   "title": "Scotland becomes first UK nation to mandate swift bricks in all new homes",
+   "url": "https://www.optimistdaily.com/2026/12/scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-homes-2/",
+   "source": "The Optimist Daily",
+   "reason": "politics"
+  },
+  {
+   "title": "Period tax scrapped in Pakistan: what the ruling means for women",
+   "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
+   "source": "The Optimist Daily",
+   "reason": "politics"
+  },
+  {
+   "title": "Baltimore reimagines what 911 can do, with $400 million to back it up",
+   "url": "https://www.optimistdaily.com/2026/12/baltimore-reimagines-what-911-can-do-with-400-million-to-back-it-up-2/",
+   "source": "The Optimist Daily",
+   "reason": "politics"
+  },
+  {
+   "title": "Climate attribution science just changed the rules for fossil fuel lawsuits",
+   "url": "https://www.optimistdaily.com/2026/12/climate-attribution-science-just-changed-the-rules-for-fossil-fuel-lawsuits-2/",
+   "source": "The Optimist Daily",
+   "reason": "politics"
   },
   {
    "title": "2026 NASA Engineering & Safety Center Honor Awards",
@@ -132,12 +216,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
    "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
    "source": "ScienceDaily",
@@ -198,12 +276,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Dramatic, Colorful Scene in Orion A",
-   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Have You Seen the Rare Winter Sunset That Makes Mussoorie Look Like the Swiss Alps?",
    "url": "https://thebetterindia.com/culture/winterline-phenomenon-sunsets-travel-mussoorie-india-12959625",
    "source": "The Better India",
@@ -225,12 +297,6 @@
    "title": "With Limited Savings & No Jobs, This Couple Set Off on an 80-Day Bike Trip Around India",
    "url": "https://thebetterindia.com/web-stories/changemakers/maharashtra-couple-india-border-motorcycle-journey-12956747",
    "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
-   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -266,6 +332,12 @@
   {
    "title": "Even a broken link can trigger a dangerous AI “meltdown”",
    "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
@@ -588,18 +660,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
-   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Your Summer Gardening Routine May Not Work in Winter. 5 Things to Change",
-   "url": "https://thebetterindia.com/gardening/winter-gardening-mistakes-to-avoid-12896225",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
    "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
    "source": "ScienceDaily",
@@ -612,18 +672,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "At 26, She Learned to Stop Laughing Loudly in Uniform. Today, This IPS Officer Wants No Woman to Shrink",
-   "url": "https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Good News in History, December 22",
-   "url": "https://www.goodnewsnetwork.org/events061222/",
-   "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
    "title": "Why Expect Holiday Traditions to Stay the Same, Even as Life Continually Changes?",
    "url": "https://nicenews.com/culture/why-expect-holiday-traditions-stay-same-even-as-life-continually-changes/",
    "source": "Nice News",
@@ -634,12 +682,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
    "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
-   "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-   "source": "Good News Network",
-   "reason": "listicle or engagement bait"
   },
   {
    "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
@@ -696,12 +738,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Scientists discover a hidden weakness in “forever chemicals”",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Two natural molecules could rival Ozempic with fewer side effects",
    "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
    "source": "ScienceDaily",
@@ -720,12 +756,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "AI can predict your risk of death from just one photo of your face",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-   "source": "ScienceDaily",
-   "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
    "title": "India Is Building One of the World’s Biggest Museums: “It’s About People and Rituals”",
    "url": "https://nicenews.com/culture/india-building-new-museum-yuge-yugeen-bharat/",
    "source": "Nice News",
@@ -735,12 +765,6 @@
    "title": "See Mesmerizing Pictures of the Northern Lights Captured for Annual Contest",
    "url": "https://nicenews.com/environment/northern-lights-photographer-2026-winners/",
    "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   }
  ]
