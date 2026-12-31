@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T17:21:30+00:00",
+ "checked_at": "2026-12-31T00:12:21+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,13 +14,55 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 7,
- "rejected_count": 125,
+ "added": 6,
+ "rejected_count": 121,
  "rejected": [
+  {
+   "title": "2026 NASA Engineering & Safety Center Honor Awards",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "Ladakh Photographer Captured an Unlikely Friendship Between Two Wild Species",
    "url": "https://thebetterindia.com/wildlife/himalayan-brown-bear-dogs-ladakh-karamjeet-singh-12965215",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "The Monkees’ really were incredible singers, and this 1967 acapella Christmas song proves it",
+   "url": "https://www.upworthy.com/monkees-1967-acapella-christmas-song-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "There’s a fascinating reason European chocolate tastes better than the American version",
+   "url": "https://www.upworthy.com/americans-and-europeans-debate-chocolate-taste-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "In an iconic 1975 clip, a teenage Michael Jackson stuns Cher during hypnotic robot dance duet",
+   "url": "https://www.upworthy.com/michael-jackson-cher-1975-clip-hypnotic-robot-dance-duet-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "85-year-old woman in senior home brings down the house with Fleetwood Mac ‘Landslide’ cover",
+   "url": "https://www.upworthy.com/85-year-old-woman-senior-home-landslide-cover-ex1/",
+   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -33,6 +75,18 @@
    "title": "Forest-Fresh Greens, Wild Mushroom Curries & Millet Rotis: A Food Lover’s Guide to Jharkhand",
    "url": "https://thebetterindia.com/food/jharkhand-indigenous-foods-koinaar-mandua-rugra-12964850",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Deception expert shares how ‘convince mode’ is a telltale sign someone is lying",
+   "url": "https://www.upworthy.com/deception-expert-shares-how-convince-mode-is-a-telltale-sign-someone-is-lying/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A movie cowboy’s scream kept turning up in space. A sound editor gave it a name that stuck.",
+   "url": "https://www.upworthy.com/a-movie-cowboys-scream-kept-turning-up-in-space-a-sound-editor-gave-it-a-name-that-stuck/",
+   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -99,66 +153,6 @@
    "title": "Counting Down to 2027: Two",
    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
    "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Turns out dogs love ‘baby talk’ after all and we’ve got science to prove it",
-   "url": "https://www.upworthy.com/turns-out-dogs-love-baby-talk-after-all-and-weve-got-science-to-prove-it/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Mary Tyler Moore’s ‘brazen’ housewife fashion on ‘The Dick Van Dyke Show’ challenged ’60s norms",
-   "url": "https://www.upworthy.com/mary-tyler-moores-brazen-housewife-fashion-on-the-dick-van-dyke-show-challenged-60s-norms/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Harvard conflict experts share the ‘Third Story’ technique for stopping an argument before it happens",
-   "url": "https://www.upworthy.com/harvard-conflict-experts-share-the-third-story-technique-for-stopping-an-argument-before-it-happens/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "In 1967, Neil Diamond wrote a broken-heart ballad. 14 years later, a reggae cover shot it to No. 1.",
-   "url": "https://www.upworthy.com/in-1967-neil-diamond-wrote-a-broken-heart-ballad-14-years-later-a-reggae-cover-shot-it-to-no-1/",
-   "source": "Upworthy",
-   "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "A Coke commercial became a hit twice. Listen for the word that disappeared on the radio.",
-   "url": "https://www.upworthy.com/a-coke-commercial-became-a-hit-twice-listen-for-the-word-that-disappeared-on-the-radio/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "X-ray analysis of ‘Mona Lisa’ reveals the hidden layers of Leonardo da Vinci’s artistic genius",
-   "url": "https://www.upworthy.com/x-ray-analysis-of-mona-lisa-reveals-the-hidden-layers-of-leonardo-da-vincis-artistic-genius/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Apple’s first American Siri found out who she was the same way the rest of us did",
-   "url": "https://www.upworthy.com/apples-first-american-siri-found-out-who-she-was-the-same-way-the-rest-of-us-did/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Dog trainer reveals the simple word you should say when your pup does something right",
-   "url": "https://www.upworthy.com/dog-trainer-reveals-the-simple-word-you-should-say-when-your-pup-does-something-right/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Woman comes up with creative hack to combat dangerous (and obnoxious) LED car headlights",
-   "url": "https://www.upworthy.com/woman-comes-up-with-creative-hack-to-combat-dangerous-and-obnoxious-led-car-headlights/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "The Evil Queen never said ‘Mirror, mirror’ in Disney’s ‘Snow White.’ Here’s why you remember it.",
-   "url": "https://www.upworthy.com/the-evil-queen-never-said-mirror-mirror-in-disneys-snow-white-heres-why-you-remember-it/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -273,24 +267,6 @@
    "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
    "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Webb Telescope Brings Hidden Stars to Light",
-   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
