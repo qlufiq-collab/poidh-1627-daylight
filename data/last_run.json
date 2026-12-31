@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T17:34:33+00:00",
+ "checked_at": "2026-12-31T23:56:20+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,13 +14,61 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 6,
- "rejected_count": 125,
+ "added": 3,
+ "rejected_count": 126,
  "rejected": [
+  {
+   "title": "Researchers are blowing people’s minds after sharing the ideal shower length",
+   "url": "https://www.upworthy.com/researchers-are-blowing-peoples-minds-after-sharing-the-ideal-shower-length/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Linda Ronstadt made ‘New Year’s Rockin’ Eve’ history playing an ‘afterthought’ that became her first hit",
+   "url": "https://www.upworthy.com/linda-ronstadt-made-new-years-rockin-eve-history-playing-an-afterthought-that-became-her-first-hit/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Parents feared ‘80s heavy metal was a path to ruin. 40 years later, the data disagrees.",
+   "url": "https://www.upworthy.com/parents-feared-80s-heavy-metal-was-a-path-to-ruin-40-years-later-the-data-disagrees/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "The real Gen X midlife crisis: Rewatching ’80s movies and realizing the parents were right",
+   "url": "https://www.upworthy.com/the-real-gen-x-midlife-crisis-rewatching-80s-movies-and-realizing-the-parents-were-right/",
+   "source": "Upworthy",
+   "reason": "harm in the headline with no sign of progress or rescue"
+  },
+  {
+   "title": "‘Through thick and thin’: What’s the bad part? History says it’s about travel.",
+   "url": "https://www.upworthy.com/through-thick-and-thin-whats-the-bad-part-history-says-its-about-travel/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Her boyfriend’s obsessed with GTA 6, so she made an app to send him on ‘missions’ to do her real errands for her",
+   "url": "https://www.upworthy.com/pn-woman-gta-6-app-boyfriend-real-life-missions/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "As a child, she picked cotton for sharecroppers. At 107, she’s a ‘living library’ of American history.",
+   "url": "https://www.upworthy.com/as-a-child-she-picked-cotton-for-sharecroppers-at-107-shes-a-living-library-of-american-history/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "This Himachal Dad’s Chat With His Son About Women’s Clothes Is the Talk Every Boy Needs",
    "url": "https://thebetterindia.com/parenting/dad-son-discussion-about-women-awkward-questions-from-parents-content-creator-anuj-paul-12968490",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -150,30 +198,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "The Monkees’ really were incredible singers, and this 1967 acapella Christmas song proves it",
-   "url": "https://www.upworthy.com/monkees-1967-acapella-christmas-song-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "There’s a fascinating reason European chocolate tastes better than the American version",
-   "url": "https://www.upworthy.com/americans-and-europeans-debate-chocolate-taste-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "In an iconic 1975 clip, a teenage Michael Jackson stuns Cher during hypnotic robot dance duet",
-   "url": "https://www.upworthy.com/michael-jackson-cher-1975-clip-hypnotic-robot-dance-duet-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "85-year-old woman in senior home brings down the house with Fleetwood Mac ‘Landslide’ cover",
-   "url": "https://www.upworthy.com/85-year-old-woman-senior-home-landslide-cover-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "How to Grow Anjeer at Home in Pots & Gardens",
    "url": "https://thebetterindia.com/gardening/how-to-grow-figs-at-home-ajneer-backyard-terrace-12964312",
    "source": "The Better India",
@@ -183,18 +207,6 @@
    "title": "Forest-Fresh Greens, Wild Mushroom Curries & Millet Rotis: A Food Lover’s Guide to Jharkhand",
    "url": "https://thebetterindia.com/food/jharkhand-indigenous-foods-koinaar-mandua-rugra-12964850",
    "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Deception expert shares how ‘convince mode’ is a telltale sign someone is lying",
-   "url": "https://www.upworthy.com/deception-expert-shares-how-convince-mode-is-a-telltale-sign-someone-is-lying/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A movie cowboy’s scream kept turning up in space. A sound editor gave it a name that stuck.",
-   "url": "https://www.upworthy.com/a-movie-cowboys-scream-kept-turning-up-in-space-a-sound-editor-gave-it-a-name-that-stuck/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -254,12 +266,6 @@
   {
    "title": "Counting Down to 2027: Two",
    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "NASA Awards Program Analysis, Support Services Contract",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
    "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
