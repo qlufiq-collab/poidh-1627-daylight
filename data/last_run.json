@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T00:12:21+00:00",
+ "checked_at": "2026-12-31T07:29:28+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,33 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 6,
+ "added": 0,
  "rejected_count": 121,
  "rejected": [
+  {
+   "title": "He’s 100 & Still Practising Law: Meet the Guinness World Record Holder With a Rare Honour",
+   "url": "https://thebetterindia.com/senior-citizens/pbalasubramanian-menon-100-year-old-lawyer-guinness-record-12965106",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
+   "url": "https://thebetterindia.com/culture/kutch-soof-embroidery-laxmi-puwar-women-artisan-business-12965025",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "APOD: 2026 December 31 – A Year of Launches",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Counting Down to 2027: One",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "2026 NASA Engineering & Safety Center Honor Awards",
    "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
@@ -180,7 +204,7 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "A Sky of Orange, Pink and Purple: Discover Mussoorie’s Rare Winterline",
+   "title": "Have You Seen the Rare Winter Sunset That Makes Mussoorie Look Like the Swiss Alps?",
    "url": "https://thebetterindia.com/culture/winterline-phenomenon-sunsets-travel-mussoorie-india-12959625",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
@@ -231,18 +255,6 @@
    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
    "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-   "source": "NASA",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
-   "title": "Counting Down to 2027: Three",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -624,12 +636,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "49-YO Bihar Woman Turns Traditional Thekua & Gujiya Into a Rs 75 Crore Business",
-   "url": "https://thebetterindia.com/startup/veena-devi-traditional-snacks-thekua-bihar-business-12933105",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
    "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
    "source": "Good News Network",
@@ -735,12 +741,6 @@
    "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "New Euro Banknotes Will Be an Ode to the Continent’s Birds — See the Cash Makeover",
-   "url": "https://nicenews.com/environment/new-euro-banknotes-birds/",
-   "source": "Nice News",
    "reason": "general outlet and the headline shows no good-news signal"
   }
  ]
