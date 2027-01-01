@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T23:56:20+00:00",
+ "checked_at": "2027-01-01T07:44:20+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,39 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 3,
- "rejected_count": 126,
+ "added": 1,
+ "rejected_count": 127,
  "rejected": [
+  {
+   "title": "As 2027 Begins, Revisit 5 Historic Events in India That Took Place on 1 January Across 200+ Years",
+   "url": "https://thebetterindia.com/culture/1-january-indian-history-events-12943936",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "2027 and Still Counting",
+   "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "source": "NASA",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "url": "https://www.nasa.gov/news-release/nasa/",
+   "source": "NASA",
+   "reason": "politics"
+  },
+  {
+   "title": "Feeling Stuck? How to Change Your Life When You’re at a Standstill",
+   "url": "https://nicenews.com/humanity/how-change-your-life-when-feeling-stuck/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "Researchers are blowing people’s minds after sharing the ideal shower length",
    "url": "https://www.upworthy.com/researchers-are-blowing-peoples-minds-after-sharing-the-ideal-shower-length/",
@@ -210,12 +240,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Snowy Chicago",
-   "url": "https://www.nasa.gov/image-article/snowy-chicago/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
    "url": "https://thebetterindia.com/gardening/grow-winter-vegetables-at-home-container-gardening-tips-abhinav-yadav-instagram-12960579",
    "source": "The Better India",
@@ -255,18 +279,6 @@
    "title": "How low should your blood pressure go? Researchers make the case for going lower",
    "url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-   "source": "NASA",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
-   "title": "Counting Down to 2027: Two",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-   "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -645,12 +657,6 @@
    "title": "Profit-Seeking E-Book Companies Are Squeezing Public Libraries With Rising Rates",
    "url": "https://www.yesmagazine.org/economic-power/2026/12/22/profit-seeking-e-book-companies-are-squeezing-public-libraries-with-rising-rates",
    "source": "YES! Magazine",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A New Shark Species Has Been Identified Off Kerala. What Do We Know About Its Survival?",
-   "url": "https://thebetterindia.com/wildlife/indian-bramble-shark-new-species-kerala-deep-sea-12936721",
-   "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
