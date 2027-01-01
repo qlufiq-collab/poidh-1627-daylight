@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T07:44:20+00:00",
+ "checked_at": "2027-01-01T17:47:55+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,13 +14,37 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 1,
+ "added": 6,
  "rejected_count": 127,
  "rejected": [
+  {
+   "title": "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
+   "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Would You Go Birdwatching With Former Hunters? 27 Meaningful Travel Ideas in India for 2027",
+   "url": "https://thebetterindia.com/sustainability/sustainable-tourism-destinations-india-2027-12970873",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "As 2027 Begins, Revisit 5 Historic Events in India That Took Place on 1 January Across 200+ Years",
    "url": "https://thebetterindia.com/culture/1-january-indian-history-events-12943936",
    "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, January 1",
+   "url": "https://www.goodnewsnetwork.org/events070101/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -618,18 +642,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors",
-   "url": "https://thebetterindia.com/conservation/nature/anini-arunachal-northeast-first-astro-tourism-observatory-12938589",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Good News in History, December 23",
-   "url": "https://www.goodnewsnetwork.org/events061223/",
-   "source": "Good News Network",
-   "reason": "horoscope, quiz or daily filler"
-  },
-  {
    "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
    "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
    "source": "ScienceDaily",
@@ -696,12 +708,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
    "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
    "source": "ScienceDaily",
@@ -723,12 +729,6 @@
    "title": "Adventurer Will Kayak 300 Miles Across World’s Most Perilous Ocean Crossings to Fundraise for Dementia Research",
    "url": "https://nicenews.com/sports/adventurer-louis-alexander-kayak-seven-crossings-dementia-research/",
    "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Scientists discover a better way to make materials glow in the dark",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-   "source": "ScienceDaily",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
