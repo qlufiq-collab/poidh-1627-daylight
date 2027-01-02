@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-02T00:18:34+00:00",
+ "checked_at": "2027-01-02T07:16:46+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,27 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 4,
+ "added": 1,
  "rejected_count": 129,
  "rejected": [
+  {
+   "title": "More Vitamin C Than Oranges: 4 Reasons to Eat Guavas & How to Grow Them at Home",
+   "url": "https://thebetterindia.com/gardening/guava-benefits-winter-how-to-grow-at-home-12940618",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "‘She Doesn’t Need a Fuller Shelf. She Needs Me To Shut the Laptop’: 4 Parents on What They’ll Do Differently in 2027",
+   "url": "https://thebetterindia.com/parenting/parenting-lessons-resolutions-2027-new-year-12970738",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "APOD: 2027 January 2 – Galaxies in Space",
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+   "source": "NASA",
+   "reason": "horoscope, quiz or daily filler"
+  },
   {
    "title": "Parents shared 24 unhinged sentences they never imagined saying before having kids",
    "url": "https://www.upworthy.com/parents-shared-24-unhinged-sentences-they-never-imagined-saying-before-having-kids-ex1/",
@@ -266,12 +284,6 @@
   {
    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-   "source": "NASA",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-   "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
    "source": "NASA",
    "reason": "general outlet and the headline shows no good-news signal"
   },
@@ -660,12 +672,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
-   "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
-   "source": "The Better India",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
    "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
    "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
    "source": "ScienceDaily",
@@ -766,12 +772,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
    "source": "ScienceDaily",
    "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
   },
   {
    "title": "Two natural molecules could rival Ozempic with fewer side effects",
