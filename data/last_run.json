@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T17:47:55+00:00",
+ "checked_at": "2027-01-02T00:18:34+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -14,9 +14,75 @@
   "YES! Magazine": "ok: 50 items"
  },
  "candidates": 370,
- "added": 6,
- "rejected_count": 127,
+ "added": 4,
+ "rejected_count": 129,
  "rejected": [
+  {
+   "title": "Parents shared 24 unhinged sentences they never imagined saying before having kids",
+   "url": "https://www.upworthy.com/parents-shared-24-unhinged-sentences-they-never-imagined-saying-before-having-kids-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Americans share 15 of the funniest things that non-Americans have said about the U.S.",
+   "url": "https://www.upworthy.com/americans-share-the-15-funniest-jokes-about-them-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "From the “Eclipse of the Century” to New Girl Scout Cookies, 9 Things to Look Forward to in 2027",
+   "url": "https://nicenews.com/culture/things-to-look-forward-to-2027/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Gen X and Boomer women who refuse to retire alone are turning to the ‘Golden Girls’ retirement plan",
+   "url": "https://www.upworthy.com/gen-x-and-boomer-women-who-refuse-to-retire-alone-are-turning-to-the-golden-girls-retirement-plan-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Precocious toddler drums and sings ‘Pocketful of Sunshine’ with stunning precision",
+   "url": "https://www.upworthy.com/musical-toddler-precisely-drums-and-sings-pocketful-of-sunshine-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Studies show non-parents are happier than parents unless 1 of these 3 things is true",
+   "url": "https://www.upworthy.com/studies-show-non-parents-are-happier-than-parents-unless-1-of-these-3-things-is-true-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "New 2027 Postage Stamps Include “Colorful Blooms” and “Mythical Creatures”: See the Lineup",
+   "url": "https://nicenews.com/culture/new-postage-stamps-coming-out-2027/",
+   "source": "Nice News",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Scientists left cinderblocks in a barren part of the sea. 3 months later they were ecstatic.",
+   "url": "https://www.upworthy.com/concrete-coral-reef-before-and-after-photos-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "An elderly woman’s card kept declining at Walmart. The teen cashier didn’t hesitate for a second.",
+   "url": "https://www.upworthy.com/walmart-teen-cashier-pays-elderly-woman-groceries-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "A teacher asked 7th graders the worst part of the 80s, and their answers have us howling",
+   "url": "https://www.upworthy.com/7th-graders-explain-the-worst-part-of-the-1980s-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Robert Irwin weighed in on the ‘100 men vs. 1 gorilla’ debate with the best possible answer",
+   "url": "https://www.upworthy.com/robert-irwin-100-humans-vs-gorilla-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
    "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802",
@@ -69,48 +135,6 @@
    "title": "Feeling Stuck? How to Change Your Life When You’re at a Standstill",
    "url": "https://nicenews.com/humanity/how-change-your-life-when-feeling-stuck/",
    "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Researchers are blowing people’s minds after sharing the ideal shower length",
-   "url": "https://www.upworthy.com/researchers-are-blowing-peoples-minds-after-sharing-the-ideal-shower-length/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Linda Ronstadt made ‘New Year’s Rockin’ Eve’ history playing an ‘afterthought’ that became her first hit",
-   "url": "https://www.upworthy.com/linda-ronstadt-made-new-years-rockin-eve-history-playing-an-afterthought-that-became-her-first-hit/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Parents feared ‘80s heavy metal was a path to ruin. 40 years later, the data disagrees.",
-   "url": "https://www.upworthy.com/parents-feared-80s-heavy-metal-was-a-path-to-ruin-40-years-later-the-data-disagrees/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "The real Gen X midlife crisis: Rewatching ’80s movies and realizing the parents were right",
-   "url": "https://www.upworthy.com/the-real-gen-x-midlife-crisis-rewatching-80s-movies-and-realizing-the-parents-were-right/",
-   "source": "Upworthy",
-   "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
-   "title": "‘Through thick and thin’: What’s the bad part? History says it’s about travel.",
-   "url": "https://www.upworthy.com/through-thick-and-thin-whats-the-bad-part-history-says-its-about-travel/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Her boyfriend’s obsessed with GTA 6, so she made an app to send him on ‘missions’ to do her real errands for her",
-   "url": "https://www.upworthy.com/pn-woman-gta-6-app-boyfriend-real-life-missions/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "As a child, she picked cotton for sharecroppers. At 107, she’s a ‘living library’ of American history.",
-   "url": "https://www.upworthy.com/as-a-child-she-picked-cotton-for-sharecroppers-at-107-shes-a-living-library-of-american-history/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -765,18 +789,6 @@
    "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
    "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "India Is Building One of the World’s Biggest Museums: “It’s About People and Rituals”",
-   "url": "https://nicenews.com/culture/india-building-new-museum-yuge-yugeen-bharat/",
-   "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "See Mesmerizing Pictures of the Northern Lights Captured for Annual Contest",
-   "url": "https://nicenews.com/environment/northern-lights-photographer-2026-winners/",
-   "source": "Nice News",
    "reason": "general outlet and the headline shows no good-news signal"
   }
  ]
