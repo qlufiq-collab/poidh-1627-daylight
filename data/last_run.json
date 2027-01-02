@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-02T07:16:46+00:00",
+ "checked_at": "2027-01-02T16:40:43+00:00",
  "sources": {
   "Good News Network": "ok: 50 items",
   "Good Good Good": "ok: 100 items",
@@ -15,8 +15,44 @@
  },
  "candidates": 370,
  "added": 1,
- "rejected_count": 129,
+ "rejected_count": 132,
  "rejected": [
+  {
+   "title": "People share their ‘unconventional’ New Year’s Eve traditions, from snacks to resolution styles",
+   "url": "https://www.upworthy.com/unconventional-new-years-eve-traditions-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Struggling to make time for self-care? These 15 micro-habits take 2 minutes or less.",
+   "url": "https://www.upworthy.com/15-micro-habits-that-take-2-minutes-or-less-ex1-2/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Chinese philosopher Confucius had wise advice for New Year’s resolutions. Start small.",
+   "url": "https://www.upworthy.com/chinese-philosopher-confucius-wise-advice-for-accomplishing-new-years-resolutions-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Flight attendants settle the reclining seat debate: Is it rude or totally fine?",
+   "url": "https://www.upworthy.com/flight-attendants-settle-the-reclining-seat-debate-is-it-rude-or-totally-fine-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Mister Rogers’ strict ‘9 rules for talking to children’ were the secret to his brilliance",
+   "url": "https://www.upworthy.com/mister-rogers-strict-9-rules-for-talking-to-children-were-the-secret-to-his-brilliance-ex1/",
+   "source": "Upworthy",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Bengal Has Its Own ‘Little Europe’: 4 Riverside Towns Near Kolkata for Your January Long Weekends",
+   "url": "https://thebetterindia.com/travel/little-europe-west-bengal-heritage-towns-near-kolkata-january-long-weekend-12971396",
+   "source": "The Better India",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
   {
    "title": "More Vitamin C Than Oranges: 4 Reasons to Eat Guavas & How to Grow Them at Home",
    "url": "https://thebetterindia.com/gardening/guava-benefits-winter-how-to-grow-at-home-12940618",
@@ -24,10 +60,28 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
+   "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+   "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-1-2-2027/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
+  },
+  {
+   "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+   "source": "ScienceDaily",
+   "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
    "title": "‘She Doesn’t Need a Fuller Shelf. She Needs Me To Shut the Laptop’: 4 Parents on What They’ll Do Differently in 2027",
    "url": "https://thebetterindia.com/parenting/parenting-lessons-resolutions-2027-new-year-12970738",
    "source": "The Better India",
    "reason": "general outlet and the headline shows no good-news signal"
+  },
+  {
+   "title": "Good News in History, January 2",
+   "url": "https://www.goodnewsnetwork.org/events070102/",
+   "source": "Good News Network",
+   "reason": "horoscope, quiz or daily filler"
   },
   {
    "title": "APOD: 2027 January 2 – Galaxies in Space",
@@ -75,30 +129,6 @@
    "title": "New 2027 Postage Stamps Include “Colorful Blooms” and “Mythical Creatures”: See the Lineup",
    "url": "https://nicenews.com/culture/new-postage-stamps-coming-out-2027/",
    "source": "Nice News",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Scientists left cinderblocks in a barren part of the sea. 3 months later they were ecstatic.",
-   "url": "https://www.upworthy.com/concrete-coral-reef-before-and-after-photos-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "An elderly woman’s card kept declining at Walmart. The teen cashier didn’t hesitate for a second.",
-   "url": "https://www.upworthy.com/walmart-teen-cashier-pays-elderly-woman-groceries-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "A teacher asked 7th graders the worst part of the 80s, and their answers have us howling",
-   "url": "https://www.upworthy.com/7th-graders-explain-the-worst-part-of-the-1980s-ex1/",
-   "source": "Upworthy",
-   "reason": "general outlet and the headline shows no good-news signal"
-  },
-  {
-   "title": "Robert Irwin weighed in on the ‘100 men vs. 1 gorilla’ debate with the best possible answer",
-   "url": "https://www.upworthy.com/robert-irwin-100-humans-vs-gorilla-ex1/",
-   "source": "Upworthy",
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
@@ -654,12 +684,6 @@
    "reason": "general outlet and the headline shows no good-news signal"
   },
   {
-   "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
-   "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
-   "source": "Good News Network",
-   "reason": "harm in the headline with no sign of progress or rescue"
-  },
-  {
    "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
    "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
    "source": "ScienceDaily",
@@ -784,12 +808,6 @@
    "url": "https://nicenews.com/culture/good-news-stories-from-2026/",
    "source": "Nice News",
    "reason": "listicle or engagement bait"
-  },
-  {
-   "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
-   "source": "ScienceDaily",
-   "reason": "general outlet and the headline shows no good-news signal"
   }
  ]
 }
